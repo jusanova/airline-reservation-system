@@ -1,0 +1,167 @@
+/* =========================
+   HERO
+   ========================= */
+
+.hero {
+  background: linear-gradient(180deg, #eaf4ff 0%, #f7fbff 70%);
+  padding: 56px 0 40px;
+  border-bottom: 1px solid rgba(17, 24, 39, 0.06);
+}
+
+.heroGrid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 32px;
+}
+
+/* =========================
+   HERO TEXT
+   ========================= */
+
+.heroText h1 {
+  margin: 0 0 12px;
+  font-size: 52px;
+  line-height: 1.05;
+}
+
+.heroText p {
+  margin: 0;
+  max-width: 52ch;
+  font-size: 16px;
+  color: #4b5563;
+}
+
+/* =========================
+   CENTER ICON
+   ========================= */
+
+.heroIcon {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+
+  font-size: 42px;
+  color: #2563eb;
+  opacity: 0.35;
+
+  pointer-events: none;
+  user-select: none;
+}
+
+/* =========================
+   SEARCH CARD
+   ========================= */
+
+.searchCard {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.09);
+}
+
+/* =========================
+   TRIP TYPE
+   ========================= */
+
+.tripType {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.tripType label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+/* =========================
+   FORM
+   ========================= */
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.field input {
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.field input:focus {
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 3px rgba(147, 197, 253, 0.35);
+}
+
+/* =========================
+   SEARCH BUTTON
+   ========================= */
+
+.searchBtn {
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 12px;
+  background: #f59e0b;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.searchBtn:hover {
+  background: #d97706;
+}
+
+/* =========================
+   ERROR
+   ========================= */
+
+.error {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 13px;
+  color: #b91c1c;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 900px) {
+  .heroGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroText h1 {
+    font-size: 40px;
+  }
+
+  .heroIcon {
+    display: none;
+  }
+}

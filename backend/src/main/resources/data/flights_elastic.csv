@@ -1,0 +1,522 @@
+﻿id,flightNumber,originAirportCode,originAirportName,originCityCode,originCityName,originCountryCode,originCountryName,destinationAirportCode,destinationAirportName,destinationCityCode,destinationCityName,destinationCountryCode,destinationCountryName,departureTime,arrivalTime,departureDate,airlineCode,airlineName,aircraftModel,aircraftManufacturer,price,availableSeats,status,stops
+1,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,01/01/2027 20:15,01/01/2027 21:20,01/01/2027,BT,Air Baltic,735,Boeing,334,164,SCHEDULED,0
+2,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,01/01/2027 22:14,02/01/2027 02:12,01/01/2027,BT,Air Baltic,735,Boeing,198,99,SCHEDULED,0
+3,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,02/01/2027 21:29,02/01/2027 23:01,02/01/2027,SK,Scandinavian Airlines System,735,Boeing,242,41,SCHEDULED,0
+4,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,03/01/2027 22:30,04/01/2027 00:29,03/01/2027,BT,Air Baltic,735,Boeing,420,12,SCHEDULED,0
+5,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,04/01/2027 07:00,04/01/2027 10:00,04/01/2027,BT,Air Baltic,735,Boeing,234,141,SCHEDULED,0
+6,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,05/01/2027 10:59,05/01/2027 12:47,05/01/2027,BT,Air Baltic,737,Boeing,390,33,SCHEDULED,0
+7,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,06/01/2027 19:59,06/01/2027 22:02,06/01/2027,BT,Air Baltic,735,Boeing,402,121,SCHEDULED,0
+8,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,07/01/2027 15:15,07/01/2027 17:01,07/01/2027,BT,Air Baltic,735,Boeing,445,53,SCHEDULED,0
+9,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,08/01/2027 09:15,08/01/2027 11:59,08/01/2027,BT,Air Baltic,735,Boeing,405,101,SCHEDULED,0
+10,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,09/01/2027 15:00,09/01/2027 16:52,09/01/2027,BT,Air Baltic,735,Boeing,276,6,SCHEDULED,0
+11,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,10/01/2027 19:30,10/01/2027 20:55,10/01/2027,BT,Air Baltic,735,Boeing,270,51,SCHEDULED,0
+12,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,10/01/2027 11:15,10/01/2027 12:45,10/01/2027,BT,Air Baltic,DH4,De Havilland Canada,377,63,SCHEDULED,0
+13,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,11/01/2027 18:15,11/01/2027 21:40,11/01/2027,SK,Scandinavian Airlines System,735,Boeing,249,117,SCHEDULED,0
+14,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,12/01/2027 06:00,12/01/2027 07:52,12/01/2027,BT,Air Baltic,735,Boeing,396,113,SCHEDULED,0
+15,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,13/01/2027 13:00,13/01/2027 14:19,13/01/2027,BT,Air Baltic,733,Boeing,221,51,SCHEDULED,0
+16,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,14/01/2027 12:00,14/01/2027 13:21,14/01/2027,BT,Air Baltic,DH4,De Havilland Canada,374,58,SCHEDULED,0
+17,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,14/01/2027 13:14,14/01/2027 16:48,14/01/2027,BT,Air Baltic,735,Boeing,426,78,SCHEDULED,0
+18,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,15/01/2027 13:45,15/01/2027 17:17,15/01/2027,BT,Air Baltic,73G,Boeing,155,169,SCHEDULED,0
+19,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,15/01/2027 04:59,15/01/2027 07:30,15/01/2027,BT,Air Baltic,DH4,De Havilland Canada,198,173,SCHEDULED,0
+20,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,16/01/2027 07:59,16/01/2027 10:23,16/01/2027,BT,Air Baltic,73G,Boeing,392,136,SCHEDULED,0
+21,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,16/01/2027 13:59,16/01/2027 15:11,16/01/2027,BT,Air Baltic,735,Boeing,433,61,SCHEDULED,0
+22,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,17/01/2027 17:30,17/01/2027 20:30,17/01/2027,BT,Air Baltic,735,Boeing,334,31,SCHEDULED,0
+23,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,18/01/2027 12:45,18/01/2027 15:15,18/01/2027,SK,Scandinavian Airlines System,735,Boeing,357,146,SCHEDULED,0
+24,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,19/01/2027 19:45,19/01/2027 20:55,19/01/2027,BT,Air Baltic,735,Boeing,241,87,SCHEDULED,0
+25,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,20/01/2027 17:30,20/01/2027 20:24,20/01/2027,BT,Air Baltic,735,Boeing,123,98,SCHEDULED,0
+26,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,20/01/2027 10:59,20/01/2027 14:37,20/01/2027,BT,Air Baltic,737,Boeing,411,36,SCHEDULED,0
+27,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,21/01/2027 09:15,21/01/2027 10:23,21/01/2027,BT,Air Baltic,735,Boeing,305,44,SCHEDULED,0
+28,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,22/01/2027 20:44,22/01/2027 22:45,22/01/2027,BT,Air Baltic,735,Boeing,326,62,SCHEDULED,0
+29,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,23/01/2027 12:45,23/01/2027 15:54,23/01/2027,BT,Air Baltic,735,Boeing,255,164,SCHEDULED,0
+30,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,24/01/2027 22:45,25/01/2027 00:47,24/01/2027,BT,Air Baltic,735,Boeing,148,161,SCHEDULED,0
+31,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,25/01/2027 18:45,25/01/2027 20:15,25/01/2027,BT,Air Baltic,735,Boeing,255,51,SCHEDULED,0
+32,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,25/01/2027 22:00,25/01/2027 23:48,25/01/2027,BT,Air Baltic,DH4,De Havilland Canada,428,46,SCHEDULED,0
+33,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,26/01/2027 18:00,26/01/2027 21:18,26/01/2027,SK,Scandinavian Airlines System,735,Boeing,400,32,SCHEDULED,0
+34,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,27/01/2027 19:30,27/01/2027 23:15,27/01/2027,BT,Air Baltic,735,Boeing,170,159,SCHEDULED,0
+35,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,27/01/2027 09:45,27/01/2027 11:23,27/01/2027,BT,Air Baltic,733,Boeing,175,18,SCHEDULED,0
+36,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,28/01/2027 07:14,28/01/2027 10:09,28/01/2027,BT,Air Baltic,DH4,De Havilland Canada,308,134,SCHEDULED,0
+37,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,28/01/2027 19:59,28/01/2027 21:35,28/01/2027,BT,Air Baltic,735,Boeing,251,70,SCHEDULED,0
+38,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,29/01/2027 07:45,29/01/2027 10:59,29/01/2027,BT,Air Baltic,73G,Boeing,123,71,SCHEDULED,0
+39,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,29/01/2027 19:00,29/01/2027 20:55,29/01/2027,BT,Air Baltic,DH4,De Havilland Canada,132,62,SCHEDULED,0
+40,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,30/01/2027 15:15,30/01/2027 18:36,30/01/2027,BT,Air Baltic,73G,Boeing,148,60,SCHEDULED,0
+41,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,31/01/2027 18:15,31/01/2027 20:03,31/01/2027,BT,Air Baltic,735,Boeing,355,134,SCHEDULED,0
+42,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,01/02/2027 05:15,01/02/2027 09:02,01/02/2027,BT,Air Baltic,735,Boeing,395,161,SCHEDULED,0
+43,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,01/02/2027 19:00,01/02/2027 22:14,01/02/2027,SK,Scandinavian Airlines System,735,Boeing,127,116,SCHEDULED,0
+44,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,02/02/2027 07:45,02/02/2027 11:06,02/02/2027,BT,Air Baltic,735,Boeing,228,55,SCHEDULED,0
+45,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,03/02/2027 15:15,03/02/2027 17:26,03/02/2027,BT,Air Baltic,735,Boeing,153,49,SCHEDULED,0
+46,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,04/02/2027 20:15,04/02/2027 23:01,04/02/2027,BT,Air Baltic,737,Boeing,429,143,SCHEDULED,0
+47,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,05/02/2027 09:29,05/02/2027 12:45,05/02/2027,BT,Air Baltic,735,Boeing,397,102,SCHEDULED,0
+48,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,05/02/2027 05:30,05/02/2027 07:34,05/02/2027,BT,Air Baltic,735,Boeing,242,20,SCHEDULED,0
+49,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,06/02/2027 17:15,06/02/2027 20:37,06/02/2027,BT,Air Baltic,735,Boeing,370,71,SCHEDULED,0
+50,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,07/02/2027 06:45,07/02/2027 08:05,07/02/2027,BT,Air Baltic,735,Boeing,369,58,SCHEDULED,0
+51,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,07/02/2027 18:29,07/02/2027 21:08,07/02/2027,BT,Air Baltic,735,Boeing,298,39,SCHEDULED,0
+52,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,08/02/2027 21:00,08/02/2027 23:55,08/02/2027,BT,Air Baltic,DH4,De Havilland Canada,450,38,SCHEDULED,0
+53,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,08/02/2027 22:30,09/02/2027 01:48,08/02/2027,SK,Scandinavian Airlines System,735,Boeing,350,63,SCHEDULED,0
+54,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/02/2027 19:14,09/02/2027 21:22,09/02/2027,BT,Air Baltic,735,Boeing,264,45,SCHEDULED,0
+55,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,10/02/2027 07:30,10/02/2027 10:43,10/02/2027,BT,Air Baltic,733,Boeing,156,64,SCHEDULED,0
+56,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,11/02/2027 18:15,11/02/2027 20:39,11/02/2027,BT,Air Baltic,DH4,De Havilland Canada,158,26,SCHEDULED,0
+57,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,12/02/2027 10:30,12/02/2027 13:18,12/02/2027,BT,Air Baltic,735,Boeing,371,68,SCHEDULED,0
+58,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,13/02/2027 16:45,13/02/2027 18:44,13/02/2027,BT,Air Baltic,73G,Boeing,212,126,SCHEDULED,0
+59,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,14/02/2027 06:15,14/02/2027 08:24,14/02/2027,BT,Air Baltic,DH4,De Havilland Canada,273,106,SCHEDULED,0
+60,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,15/02/2027 07:30,15/02/2027 10:20,15/02/2027,BT,Air Baltic,73G,Boeing,190,98,SCHEDULED,0
+61,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,16/02/2027 14:15,16/02/2027 15:17,16/02/2027,BT,Air Baltic,735,Boeing,190,48,SCHEDULED,0
+62,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,17/02/2027 13:14,17/02/2027 16:36,17/02/2027,BT,Air Baltic,735,Boeing,151,36,SCHEDULED,0
+63,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,17/02/2027 10:14,17/02/2027 14:06,17/02/2027,SK,Scandinavian Airlines System,735,Boeing,231,174,SCHEDULED,0
+64,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,18/02/2027 09:29,18/02/2027 11:53,18/02/2027,BT,Air Baltic,735,Boeing,372,170,SCHEDULED,0
+65,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,19/02/2027 09:00,19/02/2027 11:53,19/02/2027,BT,Air Baltic,735,Boeing,149,64,SCHEDULED,0
+66,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,20/02/2027 14:30,20/02/2027 16:34,20/02/2027,BT,Air Baltic,737,Boeing,169,17,SCHEDULED,0
+67,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,21/02/2027 12:45,21/02/2027 15:24,21/02/2027,BT,Air Baltic,735,Boeing,303,97,SCHEDULED,0
+68,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,22/02/2027 08:30,22/02/2027 12:04,22/02/2027,BT,Air Baltic,735,Boeing,142,74,SCHEDULED,0
+69,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,22/02/2027 22:14,23/02/2027 00:29,22/02/2027,BT,Air Baltic,735,Boeing,191,175,SCHEDULED,0
+70,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,23/02/2027 09:00,23/02/2027 11:30,23/02/2027,BT,Air Baltic,735,Boeing,209,124,SCHEDULED,0
+71,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,24/02/2027 22:30,25/02/2027 00:00,24/02/2027,BT,Air Baltic,735,Boeing,401,124,SCHEDULED,0
+72,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,25/02/2027 21:00,25/02/2027 23:42,25/02/2027,BT,Air Baltic,DH4,De Havilland Canada,261,39,SCHEDULED,0
+73,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,25/02/2027 17:15,25/02/2027 21:13,25/02/2027,SK,Scandinavian Airlines System,735,Boeing,346,5,SCHEDULED,0
+74,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,26/02/2027 19:14,26/02/2027 22:09,26/02/2027,BT,Air Baltic,735,Boeing,270,178,SCHEDULED,0
+75,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,26/02/2027 06:15,26/02/2027 10:12,26/02/2027,BT,Air Baltic,733,Boeing,148,32,SCHEDULED,0
+76,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,27/02/2027 13:30,27/02/2027 16:30,27/02/2027,BT,Air Baltic,DH4,De Havilland Canada,277,167,SCHEDULED,0
+77,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,28/02/2027 19:45,28/02/2027 22:09,28/02/2027,BT,Air Baltic,735,Boeing,376,168,SCHEDULED,0
+78,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,28/02/2027 10:14,28/02/2027 14:12,28/02/2027,BT,Air Baltic,73G,Boeing,272,160,SCHEDULED,0
+79,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,01/03/2027 13:30,01/03/2027 15:13,01/03/2027,BT,Air Baltic,DH4,De Havilland Canada,120,140,SCHEDULED,0
+80,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,02/03/2027 13:30,02/03/2027 14:30,02/03/2027,BT,Air Baltic,73G,Boeing,237,148,SCHEDULED,0
+81,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,03/03/2027 07:30,03/03/2027 09:36,03/03/2027,BT,Air Baltic,735,Boeing,143,180,SCHEDULED,0
+82,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,04/03/2027 20:15,04/03/2027 22:50,04/03/2027,BT,Air Baltic,735,Boeing,386,47,SCHEDULED,0
+83,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,04/03/2027 16:00,04/03/2027 19:07,04/03/2027,SK,Scandinavian Airlines System,735,Boeing,157,9,SCHEDULED,0
+84,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,05/03/2027 14:30,05/03/2027 16:21,05/03/2027,BT,Air Baltic,735,Boeing,335,18,SCHEDULED,0
+85,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,06/03/2027 19:59,06/03/2027 23:50,06/03/2027,BT,Air Baltic,735,Boeing,304,93,SCHEDULED,0
+86,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,07/03/2027 05:15,07/03/2027 09:00,07/03/2027,BT,Air Baltic,737,Boeing,325,57,SCHEDULED,0
+87,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,08/03/2027 15:45,08/03/2027 17:06,08/03/2027,BT,Air Baltic,735,Boeing,432,52,SCHEDULED,0
+88,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,08/03/2027 05:30,08/03/2027 08:26,08/03/2027,BT,Air Baltic,735,Boeing,122,106,SCHEDULED,0
+89,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,09/03/2027 22:14,10/03/2027 01:07,09/03/2027,BT,Air Baltic,735,Boeing,186,19,SCHEDULED,0
+90,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,10/03/2027 17:30,10/03/2027 19:07,10/03/2027,BT,Air Baltic,735,Boeing,265,61,SCHEDULED,0
+91,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,11/03/2027 17:30,11/03/2027 21:29,11/03/2027,BT,Air Baltic,735,Boeing,143,153,SCHEDULED,0
+92,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,12/03/2027 09:29,12/03/2027 11:33,12/03/2027,BT,Air Baltic,DH4,De Havilland Canada,410,91,SCHEDULED,0
+93,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,13/03/2027 16:30,13/03/2027 19:39,13/03/2027,SK,Scandinavian Airlines System,735,Boeing,322,39,SCHEDULED,0
+94,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,14/03/2027 16:45,14/03/2027 18:54,14/03/2027,BT,Air Baltic,735,Boeing,168,36,SCHEDULED,0
+95,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,15/03/2027 20:30,15/03/2027 22:25,15/03/2027,BT,Air Baltic,733,Boeing,437,114,SCHEDULED,0
+96,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,16/03/2027 17:44,16/03/2027 21:22,16/03/2027,BT,Air Baltic,DH4,De Havilland Canada,155,63,SCHEDULED,0
+97,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,16/03/2027 11:15,16/03/2027 14:28,16/03/2027,BT,Air Baltic,735,Boeing,301,51,SCHEDULED,0
+98,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,17/03/2027 21:15,18/03/2027 00:33,17/03/2027,BT,Air Baltic,73G,Boeing,298,126,SCHEDULED,0
+99,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,18/03/2027 13:59,18/03/2027 15:33,18/03/2027,BT,Air Baltic,DH4,De Havilland Canada,427,102,SCHEDULED,0
+100,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,19/03/2027 07:14,19/03/2027 08:51,19/03/2027,BT,Air Baltic,73G,Boeing,225,26,SCHEDULED,0
+101,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,19/03/2027 13:00,19/03/2027 15:09,19/03/2027,BT,Air Baltic,735,Boeing,301,130,SCHEDULED,0
+102,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,20/03/2027 08:44,20/03/2027 10:21,20/03/2027,BT,Air Baltic,735,Boeing,349,156,SCHEDULED,0
+103,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,21/03/2027 14:30,21/03/2027 17:55,21/03/2027,SK,Scandinavian Airlines System,735,Boeing,135,46,SCHEDULED,0
+104,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,21/03/2027 10:14,21/03/2027 13:21,21/03/2027,BT,Air Baltic,735,Boeing,307,154,SCHEDULED,0
+105,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,22/03/2027 09:00,22/03/2027 11:17,22/03/2027,BT,Air Baltic,735,Boeing,270,178,SCHEDULED,0
+106,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,23/03/2027 18:00,23/03/2027 20:53,23/03/2027,BT,Air Baltic,737,Boeing,363,111,SCHEDULED,0
+107,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,24/03/2027 13:45,24/03/2027 15:26,24/03/2027,BT,Air Baltic,735,Boeing,286,28,SCHEDULED,0
+108,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,25/03/2027 22:00,26/03/2027 01:27,25/03/2027,BT,Air Baltic,735,Boeing,235,45,SCHEDULED,0
+109,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,26/03/2027 07:14,26/03/2027 09:00,26/03/2027,BT,Air Baltic,735,Boeing,220,106,SCHEDULED,0
+110,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,27/03/2027 07:45,27/03/2027 09:42,27/03/2027,BT,Air Baltic,735,Boeing,348,46,SCHEDULED,0
+111,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,27/03/2027 08:44,27/03/2027 11:26,27/03/2027,BT,Air Baltic,735,Boeing,237,103,SCHEDULED,0
+112,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,28/03/2027 17:44,28/03/2027 21:00,28/03/2027,BT,Air Baltic,DH4,De Havilland Canada,212,93,SCHEDULED,0
+113,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,29/03/2027 09:29,29/03/2027 12:31,29/03/2027,SK,Scandinavian Airlines System,735,Boeing,317,89,SCHEDULED,0
+114,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,30/03/2027 14:30,30/03/2027 17:57,30/03/2027,BT,Air Baltic,735,Boeing,410,42,SCHEDULED,0
+115,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,31/03/2027 21:45,01/04/2027 00:35,31/03/2027,BT,Air Baltic,733,Boeing,369,26,SCHEDULED,0
+116,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,01/04/2027 09:15,01/04/2027 10:50,01/04/2027,BT,Air Baltic,DH4,De Havilland Canada,312,159,SCHEDULED,0
+117,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,02/04/2027 10:30,02/04/2027 13:03,02/04/2027,BT,Air Baltic,735,Boeing,141,149,SCHEDULED,0
+118,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,03/04/2027 07:59,03/04/2027 09:26,03/04/2027,BT,Air Baltic,73G,Boeing,150,94,SCHEDULED,0
+119,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,04/04/2027 12:45,04/04/2027 14:17,04/04/2027,BT,Air Baltic,DH4,De Havilland Canada,404,137,SCHEDULED,0
+120,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,04/04/2027 09:00,04/04/2027 10:54,04/04/2027,BT,Air Baltic,73G,Boeing,258,35,SCHEDULED,0
+121,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,05/04/2027 07:14,05/04/2027 09:29,05/04/2027,BT,Air Baltic,735,Boeing,379,157,SCHEDULED,0
+122,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,06/04/2027 04:59,06/04/2027 07:27,06/04/2027,BT,Air Baltic,735,Boeing,303,71,SCHEDULED,0
+123,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,07/04/2027 04:59,07/04/2027 06:40,07/04/2027,SK,Scandinavian Airlines System,735,Boeing,125,52,SCHEDULED,0
+124,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,08/04/2027 18:45,08/04/2027 21:13,08/04/2027,BT,Air Baltic,735,Boeing,424,15,SCHEDULED,0
+125,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,09/04/2027 10:30,09/04/2027 12:35,09/04/2027,BT,Air Baltic,735,Boeing,214,170,SCHEDULED,0
+126,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,10/04/2027 08:15,10/04/2027 09:54,10/04/2027,BT,Air Baltic,737,Boeing,155,32,SCHEDULED,0
+127,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,10/04/2027 07:45,10/04/2027 09:11,10/04/2027,BT,Air Baltic,735,Boeing,139,124,SCHEDULED,0
+128,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,11/04/2027 22:00,12/04/2027 01:07,11/04/2027,BT,Air Baltic,735,Boeing,255,73,SCHEDULED,0
+129,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,12/04/2027 13:14,12/04/2027 16:43,12/04/2027,BT,Air Baltic,735,Boeing,356,66,SCHEDULED,0
+130,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,12/04/2027 09:15,12/04/2027 11:53,12/04/2027,BT,Air Baltic,735,Boeing,259,93,SCHEDULED,0
+131,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,13/04/2027 15:29,13/04/2027 18:13,13/04/2027,BT,Air Baltic,735,Boeing,211,122,SCHEDULED,0
+132,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,14/04/2027 07:45,14/04/2027 09:24,14/04/2027,BT,Air Baltic,DH4,De Havilland Canada,121,13,SCHEDULED,0
+133,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,15/04/2027 14:44,15/04/2027 16:07,15/04/2027,SK,Scandinavian Airlines System,735,Boeing,127,113,SCHEDULED,0
+134,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,15/04/2027 19:45,15/04/2027 20:53,15/04/2027,BT,Air Baltic,735,Boeing,213,69,SCHEDULED,0
+135,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,16/04/2027 19:00,16/04/2027 20:35,16/04/2027,BT,Air Baltic,733,Boeing,130,90,SCHEDULED,0
+136,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,17/04/2027 10:45,17/04/2027 12:11,17/04/2027,BT,Air Baltic,DH4,De Havilland Canada,173,151,SCHEDULED,0
+137,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,18/04/2027 20:44,18/04/2027 21:51,18/04/2027,BT,Air Baltic,735,Boeing,223,29,SCHEDULED,0
+138,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,19/04/2027 11:30,19/04/2027 14:50,19/04/2027,BT,Air Baltic,73G,Boeing,121,57,SCHEDULED,0
+139,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,20/04/2027 10:45,20/04/2027 14:15,20/04/2027,BT,Air Baltic,DH4,De Havilland Canada,349,170,SCHEDULED,0
+140,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,21/04/2027 14:44,21/04/2027 17:48,21/04/2027,BT,Air Baltic,73G,Boeing,229,122,SCHEDULED,0
+141,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,22/04/2027 08:44,22/04/2027 10:48,22/04/2027,BT,Air Baltic,735,Boeing,211,125,SCHEDULED,0
+142,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,22/04/2027 10:45,22/04/2027 14:37,22/04/2027,BT,Air Baltic,735,Boeing,379,25,SCHEDULED,0
+143,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,23/04/2027 12:45,23/04/2027 16:00,23/04/2027,SK,Scandinavian Airlines System,735,Boeing,274,142,SCHEDULED,0
+144,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,24/04/2027 04:59,24/04/2027 07:05,24/04/2027,BT,Air Baltic,735,Boeing,157,83,SCHEDULED,0
+145,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,25/04/2027 14:30,25/04/2027 17:50,25/04/2027,BT,Air Baltic,735,Boeing,240,98,SCHEDULED,0
+146,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,26/04/2027 09:45,26/04/2027 12:35,26/04/2027,BT,Air Baltic,737,Boeing,170,162,SCHEDULED,0
+147,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,27/04/2027 17:30,27/04/2027 18:47,27/04/2027,BT,Air Baltic,735,Boeing,299,115,SCHEDULED,0
+148,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,27/04/2027 21:15,28/04/2027 00:53,27/04/2027,BT,Air Baltic,735,Boeing,424,32,SCHEDULED,0
+149,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,28/04/2027 08:15,28/04/2027 11:01,28/04/2027,BT,Air Baltic,735,Boeing,230,13,SCHEDULED,0
+150,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,29/04/2027 22:30,30/04/2027 00:56,29/04/2027,BT,Air Baltic,735,Boeing,237,9,SCHEDULED,0
+151,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,30/04/2027 17:30,30/04/2027 18:35,30/04/2027,BT,Air Baltic,735,Boeing,414,171,SCHEDULED,0
+152,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,01/05/2027 13:45,01/05/2027 16:30,01/05/2027,BT,Air Baltic,DH4,De Havilland Canada,404,18,SCHEDULED,0
+153,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,02/05/2027 18:15,02/05/2027 20:08,02/05/2027,SK,Scandinavian Airlines System,735,Boeing,398,168,SCHEDULED,0
+154,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,03/05/2027 07:30,03/05/2027 09:56,03/05/2027,BT,Air Baltic,735,Boeing,255,47,SCHEDULED,0
+155,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,04/05/2027 06:29,04/05/2027 09:29,04/05/2027,BT,Air Baltic,733,Boeing,269,95,SCHEDULED,0
+156,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,05/05/2027 16:00,05/05/2027 18:11,05/05/2027,BT,Air Baltic,DH4,De Havilland Canada,370,33,SCHEDULED,0
+157,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,05/05/2027 20:44,05/05/2027 23:21,05/05/2027,BT,Air Baltic,735,Boeing,405,94,SCHEDULED,0
+158,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,06/05/2027 05:30,06/05/2027 08:28,06/05/2027,BT,Air Baltic,73G,Boeing,418,93,SCHEDULED,0
+159,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,07/05/2027 22:14,08/05/2027 01:32,07/05/2027,BT,Air Baltic,DH4,De Havilland Canada,184,159,SCHEDULED,0
+160,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,08/05/2027 07:45,08/05/2027 11:15,08/05/2027,BT,Air Baltic,73G,Boeing,355,5,SCHEDULED,0
+161,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,08/05/2027 07:14,08/05/2027 09:15,08/05/2027,BT,Air Baltic,735,Boeing,143,80,SCHEDULED,0
+162,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,09/05/2027 05:44,09/05/2027 09:17,09/05/2027,BT,Air Baltic,735,Boeing,317,139,SCHEDULED,0
+163,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,10/05/2027 16:59,10/05/2027 19:00,10/05/2027,SK,Scandinavian Airlines System,735,Boeing,317,115,SCHEDULED,0
+164,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,11/05/2027 10:59,11/05/2027 14:35,11/05/2027,BT,Air Baltic,735,Boeing,347,8,SCHEDULED,0
+165,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,12/05/2027 22:45,13/05/2027 02:14,12/05/2027,BT,Air Baltic,735,Boeing,312,46,SCHEDULED,0
+166,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,13/05/2027 12:15,13/05/2027 13:43,13/05/2027,BT,Air Baltic,737,Boeing,247,111,SCHEDULED,0
+167,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,14/05/2027 16:00,14/05/2027 18:31,14/05/2027,BT,Air Baltic,735,Boeing,285,90,SCHEDULED,0
+168,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,15/05/2027 12:45,15/05/2027 15:02,15/05/2027,BT,Air Baltic,735,Boeing,169,147,SCHEDULED,0
+169,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,16/05/2027 18:15,16/05/2027 20:21,16/05/2027,BT,Air Baltic,735,Boeing,185,147,SCHEDULED,0
+170,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,17/05/2027 18:45,17/05/2027 22:29,17/05/2027,BT,Air Baltic,735,Boeing,344,68,SCHEDULED,0
+171,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,18/05/2027 14:44,18/05/2027 15:54,18/05/2027,BT,Air Baltic,735,Boeing,352,35,SCHEDULED,0
+172,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,19/05/2027 11:15,19/05/2027 12:27,19/05/2027,BT,Air Baltic,DH4,De Havilland Canada,436,99,SCHEDULED,0
+173,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,20/05/2027 05:15,20/05/2027 09:15,20/05/2027,SK,Scandinavian Airlines System,735,Boeing,243,47,SCHEDULED,0
+174,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,21/05/2027 21:29,22/05/2027 00:09,21/05/2027,BT,Air Baltic,735,Boeing,179,142,SCHEDULED,0
+175,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,22/05/2027 09:29,22/05/2027 11:57,22/05/2027,BT,Air Baltic,733,Boeing,441,160,SCHEDULED,0
+176,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/05/2027 07:59,23/05/2027 10:07,23/05/2027,BT,Air Baltic,DH4,De Havilland Canada,203,32,SCHEDULED,0
+177,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/05/2027 17:44,23/05/2027 20:33,23/05/2027,BT,Air Baltic,735,Boeing,393,44,SCHEDULED,0
+178,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,24/05/2027 13:14,24/05/2027 14:19,24/05/2027,BT,Air Baltic,73G,Boeing,414,84,SCHEDULED,0
+179,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,25/05/2027 12:45,25/05/2027 15:35,25/05/2027,BT,Air Baltic,DH4,De Havilland Canada,316,134,SCHEDULED,0
+180,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,26/05/2027 14:15,26/05/2027 15:29,26/05/2027,BT,Air Baltic,73G,Boeing,235,168,SCHEDULED,0
+181,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,27/05/2027 12:15,27/05/2027 15:18,27/05/2027,BT,Air Baltic,735,Boeing,259,109,SCHEDULED,0
+182,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,28/05/2027 16:45,28/05/2027 19:59,28/05/2027,BT,Air Baltic,735,Boeing,353,132,SCHEDULED,0
+183,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,29/05/2027 14:30,29/05/2027 17:26,29/05/2027,SK,Scandinavian Airlines System,735,Boeing,363,23,SCHEDULED,0
+184,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,30/05/2027 07:59,30/05/2027 11:15,30/05/2027,BT,Air Baltic,735,Boeing,393,57,SCHEDULED,0
+185,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,30/05/2027 08:30,30/05/2027 10:29,30/05/2027,BT,Air Baltic,735,Boeing,199,133,SCHEDULED,0
+186,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,31/05/2027 19:45,31/05/2027 21:09,31/05/2027,BT,Air Baltic,737,Boeing,376,117,SCHEDULED,0
+187,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,01/06/2027 08:15,01/06/2027 09:56,01/06/2027,BT,Air Baltic,735,Boeing,280,77,SCHEDULED,0
+188,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,02/06/2027 10:00,02/06/2027 12:33,02/06/2027,BT,Air Baltic,735,Boeing,337,159,SCHEDULED,0
+189,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,03/06/2027 13:14,03/06/2027 14:42,03/06/2027,BT,Air Baltic,735,Boeing,350,134,SCHEDULED,0
+190,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,03/06/2027 21:45,03/06/2027 23:12,03/06/2027,BT,Air Baltic,735,Boeing,428,79,SCHEDULED,0
+191,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,04/06/2027 16:59,04/06/2027 18:56,04/06/2027,BT,Air Baltic,735,Boeing,421,72,SCHEDULED,0
+192,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,05/06/2027 09:00,05/06/2027 12:02,05/06/2027,BT,Air Baltic,DH4,De Havilland Canada,358,64,SCHEDULED,0
+193,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,05/06/2027 07:59,05/06/2027 09:45,05/06/2027,SK,Scandinavian Airlines System,735,Boeing,205,175,SCHEDULED,0
+194,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,06/06/2027 19:45,06/06/2027 22:57,06/06/2027,BT,Air Baltic,735,Boeing,272,17,SCHEDULED,0
+195,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,07/06/2027 10:14,07/06/2027 13:41,07/06/2027,BT,Air Baltic,733,Boeing,360,144,SCHEDULED,0
+196,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,08/06/2027 16:00,08/06/2027 18:08,08/06/2027,BT,Air Baltic,DH4,De Havilland Canada,422,50,SCHEDULED,0
+197,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/06/2027 15:15,09/06/2027 18:02,09/06/2027,BT,Air Baltic,735,Boeing,360,80,SCHEDULED,0
+198,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/06/2027 06:15,09/06/2027 07:52,09/06/2027,BT,Air Baltic,73G,Boeing,346,47,SCHEDULED,0
+199,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,10/06/2027 09:15,10/06/2027 11:28,10/06/2027,BT,Air Baltic,DH4,De Havilland Canada,135,90,SCHEDULED,0
+200,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,10/06/2027 09:00,10/06/2027 11:46,10/06/2027,BT,Air Baltic,73G,Boeing,220,171,SCHEDULED,0
+201,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,11/06/2027 14:44,11/06/2027 18:40,11/06/2027,BT,Air Baltic,735,Boeing,410,97,SCHEDULED,0
+202,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,12/06/2027 19:00,12/06/2027 20:01,12/06/2027,BT,Air Baltic,735,Boeing,294,174,SCHEDULED,0
+203,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,13/06/2027 06:29,13/06/2027 07:50,13/06/2027,SK,Scandinavian Airlines System,735,Boeing,263,155,SCHEDULED,0
+204,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,14/06/2027 11:15,14/06/2027 14:15,14/06/2027,BT,Air Baltic,735,Boeing,351,43,SCHEDULED,0
+205,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,15/06/2027 21:29,15/06/2027 23:15,15/06/2027,BT,Air Baltic,735,Boeing,364,67,SCHEDULED,0
+206,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,16/06/2027 22:45,17/06/2027 00:27,16/06/2027,BT,Air Baltic,737,Boeing,150,124,SCHEDULED,0
+207,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,16/06/2027 06:00,16/06/2027 07:34,16/06/2027,BT,Air Baltic,735,Boeing,399,95,SCHEDULED,0
+208,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,17/06/2027 09:00,17/06/2027 12:08,17/06/2027,BT,Air Baltic,735,Boeing,374,34,SCHEDULED,0
+209,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,17/06/2027 21:15,17/06/2027 22:59,17/06/2027,BT,Air Baltic,735,Boeing,405,38,SCHEDULED,0
+210,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,18/06/2027 17:15,18/06/2027 20:28,18/06/2027,BT,Air Baltic,735,Boeing,397,172,SCHEDULED,0
+211,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,19/06/2027 10:30,19/06/2027 13:34,19/06/2027,BT,Air Baltic,735,Boeing,227,40,SCHEDULED,0
+212,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,19/06/2027 06:00,19/06/2027 09:27,19/06/2027,BT,Air Baltic,DH4,De Havilland Canada,449,79,SCHEDULED,0
+213,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,20/06/2027 16:14,20/06/2027 18:31,20/06/2027,SK,Scandinavian Airlines System,735,Boeing,174,31,SCHEDULED,0
+214,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,21/06/2027 14:15,21/06/2027 15:56,21/06/2027,BT,Air Baltic,735,Boeing,359,51,SCHEDULED,0
+215,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,21/06/2027 13:30,21/06/2027 15:11,21/06/2027,BT,Air Baltic,733,Boeing,297,11,SCHEDULED,0
+216,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,22/06/2027 14:44,22/06/2027 16:39,22/06/2027,BT,Air Baltic,DH4,De Havilland Canada,443,106,SCHEDULED,0
+217,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/06/2027 15:00,23/06/2027 16:18,23/06/2027,BT,Air Baltic,735,Boeing,214,94,SCHEDULED,0
+218,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/06/2027 20:44,24/06/2027 00:27,23/06/2027,BT,Air Baltic,73G,Boeing,132,38,SCHEDULED,0
+219,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,24/06/2027 07:45,24/06/2027 10:03,24/06/2027,BT,Air Baltic,DH4,De Havilland Canada,185,91,SCHEDULED,0
+220,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,25/06/2027 16:14,25/06/2027 18:22,25/06/2027,BT,Air Baltic,73G,Boeing,343,153,SCHEDULED,0
+221,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,26/06/2027 15:00,26/06/2027 17:48,26/06/2027,BT,Air Baltic,735,Boeing,414,129,SCHEDULED,0
+222,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,27/06/2027 21:15,28/06/2027 01:05,27/06/2027,BT,Air Baltic,735,Boeing,344,28,SCHEDULED,0
+223,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,28/06/2027 05:30,28/06/2027 07:47,28/06/2027,SK,Scandinavian Airlines System,735,Boeing,139,87,SCHEDULED,0
+224,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,29/06/2027 07:30,29/06/2027 08:30,29/06/2027,BT,Air Baltic,735,Boeing,239,146,SCHEDULED,0
+225,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,30/06/2027 12:29,30/06/2027 14:26,30/06/2027,BT,Air Baltic,735,Boeing,408,163,SCHEDULED,0
+226,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,01/07/2027 16:00,01/07/2027 18:47,01/07/2027,BT,Air Baltic,737,Boeing,275,125,SCHEDULED,0
+227,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,02/07/2027 07:14,02/07/2027 08:42,02/07/2027,BT,Air Baltic,735,Boeing,233,78,SCHEDULED,0
+228,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,03/07/2027 18:00,03/07/2027 21:29,03/07/2027,BT,Air Baltic,735,Boeing,360,43,SCHEDULED,0
+229,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,03/07/2027 14:15,03/07/2027 15:20,03/07/2027,BT,Air Baltic,735,Boeing,283,172,SCHEDULED,0
+230,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,04/07/2027 09:00,04/07/2027 10:39,04/07/2027,BT,Air Baltic,735,Boeing,434,28,SCHEDULED,0
+231,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,04/07/2027 20:30,05/07/2027 00:11,04/07/2027,BT,Air Baltic,735,Boeing,142,120,SCHEDULED,0
+232,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,05/07/2027 06:29,05/07/2027 07:41,05/07/2027,BT,Air Baltic,DH4,De Havilland Canada,402,166,SCHEDULED,0
+233,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,06/07/2027 07:59,06/07/2027 10:21,06/07/2027,SK,Scandinavian Airlines System,735,Boeing,199,72,SCHEDULED,0
+234,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,07/07/2027 21:15,07/07/2027 22:59,07/07/2027,BT,Air Baltic,735,Boeing,351,71,SCHEDULED,0
+235,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,08/07/2027 09:15,08/07/2027 11:28,08/07/2027,BT,Air Baltic,733,Boeing,139,25,SCHEDULED,0
+236,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/07/2027 20:15,09/07/2027 22:20,09/07/2027,BT,Air Baltic,DH4,De Havilland Canada,325,162,SCHEDULED,0
+237,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,10/07/2027 08:44,10/07/2027 11:53,10/07/2027,BT,Air Baltic,735,Boeing,120,121,SCHEDULED,0
+238,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,11/07/2027 17:15,11/07/2027 21:02,11/07/2027,BT,Air Baltic,73G,Boeing,343,61,SCHEDULED,0
+239,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,11/07/2027 19:45,11/07/2027 21:13,11/07/2027,BT,Air Baltic,DH4,De Havilland Canada,126,154,SCHEDULED,0
+240,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,12/07/2027 13:59,12/07/2027 15:40,12/07/2027,BT,Air Baltic,73G,Boeing,342,64,SCHEDULED,0
+241,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,13/07/2027 07:30,13/07/2027 09:58,13/07/2027,BT,Air Baltic,735,Boeing,244,116,SCHEDULED,0
+242,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,14/07/2027 08:15,14/07/2027 09:42,14/07/2027,BT,Air Baltic,735,Boeing,253,137,SCHEDULED,0
+243,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,15/07/2027 08:44,15/07/2027 10:43,15/07/2027,SK,Scandinavian Airlines System,735,Boeing,335,152,SCHEDULED,0
+244,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,16/07/2027 13:30,16/07/2027 15:49,16/07/2027,BT,Air Baltic,735,Boeing,235,81,SCHEDULED,0
+245,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,17/07/2027 19:14,17/07/2027 22:41,17/07/2027,BT,Air Baltic,735,Boeing,391,172,SCHEDULED,0
+246,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,18/07/2027 11:30,18/07/2027 13:14,18/07/2027,BT,Air Baltic,737,Boeing,386,114,SCHEDULED,0
+247,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,19/07/2027 22:00,19/07/2027 23:15,19/07/2027,BT,Air Baltic,735,Boeing,290,74,SCHEDULED,0
+248,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,19/07/2027 08:30,19/07/2027 11:51,19/07/2027,BT,Air Baltic,735,Boeing,313,19,SCHEDULED,0
+249,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,20/07/2027 06:45,20/07/2027 10:45,20/07/2027,BT,Air Baltic,735,Boeing,332,135,SCHEDULED,0
+250,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,21/07/2027 20:15,21/07/2027 21:20,21/07/2027,BT,Air Baltic,735,Boeing,312,67,SCHEDULED,0
+251,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,21/07/2027 05:30,21/07/2027 07:02,21/07/2027,BT,Air Baltic,735,Boeing,294,111,SCHEDULED,0
+252,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,22/07/2027 04:59,22/07/2027 07:23,22/07/2027,BT,Air Baltic,DH4,De Havilland Canada,229,12,SCHEDULED,0
+253,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/07/2027 14:44,23/07/2027 18:11,23/07/2027,SK,Scandinavian Airlines System,735,Boeing,390,68,SCHEDULED,0
+254,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,24/07/2027 18:29,24/07/2027 21:58,24/07/2027,BT,Air Baltic,735,Boeing,353,102,SCHEDULED,0
+255,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,24/07/2027 20:30,24/07/2027 22:38,24/07/2027,BT,Air Baltic,733,Boeing,262,9,SCHEDULED,0
+256,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,25/07/2027 06:45,25/07/2027 08:55,25/07/2027,BT,Air Baltic,DH4,De Havilland Canada,329,170,SCHEDULED,0
+257,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,25/07/2027 18:45,25/07/2027 22:16,25/07/2027,BT,Air Baltic,735,Boeing,232,60,SCHEDULED,0
+258,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,26/07/2027 10:00,26/07/2027 11:35,26/07/2027,BT,Air Baltic,73G,Boeing,259,75,SCHEDULED,0
+259,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,26/07/2027 14:30,26/07/2027 16:50,26/07/2027,BT,Air Baltic,DH4,De Havilland Canada,403,109,SCHEDULED,0
+260,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,27/07/2027 17:15,27/07/2027 18:17,27/07/2027,BT,Air Baltic,73G,Boeing,400,125,SCHEDULED,0
+261,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,27/07/2027 08:44,27/07/2027 11:35,27/07/2027,BT,Air Baltic,735,Boeing,397,131,SCHEDULED,0
+262,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,28/07/2027 10:45,28/07/2027 14:05,28/07/2027,BT,Air Baltic,735,Boeing,236,70,SCHEDULED,0
+263,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,28/07/2027 21:15,28/07/2027 23:53,28/07/2027,SK,Scandinavian Airlines System,735,Boeing,251,33,SCHEDULED,0
+264,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,29/07/2027 06:45,29/07/2027 10:23,29/07/2027,BT,Air Baltic,735,Boeing,339,126,SCHEDULED,0
+265,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,30/07/2027 13:59,30/07/2027 17:08,30/07/2027,BT,Air Baltic,735,Boeing,336,168,SCHEDULED,0
+266,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,30/07/2027 12:29,30/07/2027 14:55,30/07/2027,BT,Air Baltic,737,Boeing,311,56,SCHEDULED,0
+267,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,31/07/2027 14:44,31/07/2027 16:03,31/07/2027,BT,Air Baltic,735,Boeing,365,176,SCHEDULED,0
+268,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,31/07/2027 07:30,31/07/2027 09:31,31/07/2027,BT,Air Baltic,735,Boeing,178,75,SCHEDULED,0
+269,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,01/08/2027 21:15,01/08/2027 23:01,01/08/2027,BT,Air Baltic,735,Boeing,365,167,SCHEDULED,0
+270,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,02/08/2027 12:29,02/08/2027 15:29,02/08/2027,BT,Air Baltic,735,Boeing,429,55,SCHEDULED,0
+271,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,03/08/2027 06:15,03/08/2027 09:49,03/08/2027,BT,Air Baltic,735,Boeing,151,149,SCHEDULED,0
+272,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,04/08/2027 11:30,04/08/2027 14:46,04/08/2027,BT,Air Baltic,DH4,De Havilland Canada,345,32,SCHEDULED,0
+273,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,04/08/2027 14:44,04/08/2027 16:25,04/08/2027,SK,Scandinavian Airlines System,735,Boeing,343,142,SCHEDULED,0
+274,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,05/08/2027 19:30,05/08/2027 21:31,05/08/2027,BT,Air Baltic,735,Boeing,155,42,SCHEDULED,0
+275,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,05/08/2027 05:30,05/08/2027 07:50,05/08/2027,BT,Air Baltic,733,Boeing,389,155,SCHEDULED,0
+276,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,06/08/2027 07:00,06/08/2027 09:56,06/08/2027,BT,Air Baltic,DH4,De Havilland Canada,191,32,SCHEDULED,0
+277,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,06/08/2027 13:45,06/08/2027 17:39,06/08/2027,BT,Air Baltic,735,Boeing,258,129,SCHEDULED,0
+278,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,07/08/2027 22:14,07/08/2027 23:57,07/08/2027,BT,Air Baltic,73G,Boeing,123,118,SCHEDULED,0
+279,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,08/08/2027 18:15,08/08/2027 19:41,08/08/2027,BT,Air Baltic,DH4,De Havilland Canada,135,79,SCHEDULED,0
+280,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,08/08/2027 22:14,09/08/2027 00:38,08/08/2027,BT,Air Baltic,73G,Boeing,196,5,SCHEDULED,0
+281,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,09/08/2027 13:14,09/08/2027 14:42,09/08/2027,BT,Air Baltic,735,Boeing,135,102,SCHEDULED,0
+282,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,10/08/2027 19:59,10/08/2027 23:21,10/08/2027,BT,Air Baltic,735,Boeing,364,15,SCHEDULED,0
+283,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,11/08/2027 19:30,11/08/2027 20:48,11/08/2027,SK,Scandinavian Airlines System,735,Boeing,282,173,SCHEDULED,0
+284,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,11/08/2027 15:00,11/08/2027 16:23,11/08/2027,BT,Air Baltic,735,Boeing,255,162,SCHEDULED,0
+285,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,12/08/2027 19:00,12/08/2027 22:52,12/08/2027,BT,Air Baltic,735,Boeing,442,43,SCHEDULED,0
+286,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,13/08/2027 09:00,13/08/2027 12:15,13/08/2027,BT,Air Baltic,737,Boeing,219,9,SCHEDULED,0
+287,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,14/08/2027 11:30,14/08/2027 13:16,14/08/2027,BT,Air Baltic,735,Boeing,427,128,SCHEDULED,0
+288,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,15/08/2027 05:15,15/08/2027 08:57,15/08/2027,BT,Air Baltic,735,Boeing,260,148,SCHEDULED,0
+289,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,15/08/2027 10:59,15/08/2027 14:21,15/08/2027,BT,Air Baltic,735,Boeing,372,119,SCHEDULED,0
+290,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,16/08/2027 22:00,17/08/2027 00:51,16/08/2027,BT,Air Baltic,735,Boeing,137,59,SCHEDULED,0
+291,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,16/08/2027 22:14,17/08/2027 01:57,16/08/2027,BT,Air Baltic,735,Boeing,121,55,SCHEDULED,0
+292,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,17/08/2027 14:30,17/08/2027 16:16,17/08/2027,BT,Air Baltic,DH4,De Havilland Canada,145,30,SCHEDULED,0
+293,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,18/08/2027 12:45,18/08/2027 14:53,18/08/2027,SK,Scandinavian Airlines System,735,Boeing,355,77,SCHEDULED,0
+294,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,19/08/2027 22:45,20/08/2027 01:59,19/08/2027,BT,Air Baltic,735,Boeing,377,46,SCHEDULED,0
+295,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,19/08/2027 21:45,20/08/2027 01:36,19/08/2027,BT,Air Baltic,733,Boeing,391,152,SCHEDULED,0
+296,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,20/08/2027 22:45,21/08/2027 01:50,20/08/2027,BT,Air Baltic,DH4,De Havilland Canada,336,13,SCHEDULED,0
+297,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,20/08/2027 11:44,20/08/2027 13:29,20/08/2027,BT,Air Baltic,735,Boeing,240,100,SCHEDULED,0
+298,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,21/08/2027 10:30,21/08/2027 13:09,21/08/2027,BT,Air Baltic,73G,Boeing,343,179,SCHEDULED,0
+299,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,21/08/2027 15:29,21/08/2027 17:30,21/08/2027,BT,Air Baltic,DH4,De Havilland Canada,321,94,SCHEDULED,0
+300,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,22/08/2027 21:15,22/08/2027 23:51,22/08/2027,BT,Air Baltic,73G,Boeing,192,171,SCHEDULED,0
+301,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,23/08/2027 05:44,23/08/2027 08:06,23/08/2027,BT,Air Baltic,735,Boeing,275,150,SCHEDULED,0
+302,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,24/08/2027 11:15,24/08/2027 14:35,24/08/2027,BT,Air Baltic,735,Boeing,430,143,SCHEDULED,0
+303,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,25/08/2027 14:30,25/08/2027 18:15,25/08/2027,SK,Scandinavian Airlines System,735,Boeing,230,110,SCHEDULED,0
+304,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,26/08/2027 06:29,26/08/2027 08:48,26/08/2027,BT,Air Baltic,735,Boeing,174,39,SCHEDULED,0
+305,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,27/08/2027 19:45,27/08/2027 21:58,27/08/2027,BT,Air Baltic,735,Boeing,185,98,SCHEDULED,0
+306,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,28/08/2027 10:30,28/08/2027 13:54,28/08/2027,BT,Air Baltic,737,Boeing,352,32,SCHEDULED,0
+307,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,28/08/2027 05:44,28/08/2027 08:35,28/08/2027,BT,Air Baltic,735,Boeing,183,172,SCHEDULED,0
+308,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,29/08/2027 06:45,29/08/2027 09:53,29/08/2027,BT,Air Baltic,735,Boeing,197,126,SCHEDULED,0
+309,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,30/08/2027 19:00,30/08/2027 20:48,30/08/2027,BT,Air Baltic,735,Boeing,225,163,SCHEDULED,0
+310,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,31/08/2027 12:29,31/08/2027 15:18,31/08/2027,BT,Air Baltic,735,Boeing,245,128,SCHEDULED,0
+311,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,01/09/2027 22:30,02/09/2027 01:45,01/09/2027,BT,Air Baltic,735,Boeing,168,34,SCHEDULED,0
+312,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,02/09/2027 16:14,02/09/2027 19:07,02/09/2027,BT,Air Baltic,DH4,De Havilland Canada,147,175,SCHEDULED,0
+313,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,03/09/2027 09:15,03/09/2027 11:24,03/09/2027,SK,Scandinavian Airlines System,735,Boeing,436,16,SCHEDULED,0
+314,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,04/09/2027 19:59,04/09/2027 23:42,04/09/2027,BT,Air Baltic,735,Boeing,363,104,SCHEDULED,0
+315,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,05/09/2027 10:14,05/09/2027 13:07,05/09/2027,BT,Air Baltic,733,Boeing,227,101,SCHEDULED,0
+316,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,05/09/2027 11:44,05/09/2027 15:13,05/09/2027,BT,Air Baltic,DH4,De Havilland Canada,150,45,SCHEDULED,0
+317,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,06/09/2027 19:30,06/09/2027 21:40,06/09/2027,BT,Air Baltic,735,Boeing,337,63,SCHEDULED,0
+318,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,07/09/2027 08:30,07/09/2027 11:59,07/09/2027,BT,Air Baltic,73G,Boeing,169,156,SCHEDULED,0
+319,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,08/09/2027 19:45,08/09/2027 22:12,08/09/2027,BT,Air Baltic,DH4,De Havilland Canada,378,75,SCHEDULED,0
+320,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/09/2027 09:15,09/09/2027 11:30,09/09/2027,BT,Air Baltic,73G,Boeing,139,39,SCHEDULED,0
+321,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,09/09/2027 06:29,09/09/2027 09:47,09/09/2027,BT,Air Baltic,735,Boeing,313,111,SCHEDULED,0
+322,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,10/09/2027 21:00,10/09/2027 22:21,10/09/2027,BT,Air Baltic,735,Boeing,260,113,SCHEDULED,0
+323,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,10/09/2027 08:15,10/09/2027 12:13,10/09/2027,SK,Scandinavian Airlines System,735,Boeing,373,19,SCHEDULED,0
+324,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,11/09/2027 07:30,11/09/2027 08:33,11/09/2027,BT,Air Baltic,735,Boeing,150,22,SCHEDULED,0
+325,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,12/09/2027 13:59,12/09/2027 16:25,12/09/2027,BT,Air Baltic,735,Boeing,442,37,SCHEDULED,0
+326,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,12/09/2027 11:44,12/09/2027 12:56,12/09/2027,BT,Air Baltic,737,Boeing,357,176,SCHEDULED,0
+327,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,13/09/2027 15:45,13/09/2027 19:12,13/09/2027,BT,Air Baltic,735,Boeing,352,119,SCHEDULED,0
+328,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,13/09/2027 18:00,13/09/2027 19:02,13/09/2027,BT,Air Baltic,735,Boeing,120,90,SCHEDULED,0
+329,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,14/09/2027 22:45,15/09/2027 01:29,14/09/2027,BT,Air Baltic,735,Boeing,163,143,SCHEDULED,0
+330,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,15/09/2027 19:45,15/09/2027 22:27,15/09/2027,BT,Air Baltic,735,Boeing,387,112,SCHEDULED,0
+331,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,16/09/2027 17:15,16/09/2027 19:18,16/09/2027,BT,Air Baltic,735,Boeing,220,21,SCHEDULED,0
+332,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,17/09/2027 08:15,17/09/2027 11:19,17/09/2027,BT,Air Baltic,DH4,De Havilland Canada,252,159,SCHEDULED,0
+333,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,17/09/2027 16:30,17/09/2027 19:32,17/09/2027,SK,Scandinavian Airlines System,735,Boeing,226,23,SCHEDULED,0
+334,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,18/09/2027 21:15,19/09/2027 00:18,18/09/2027,BT,Air Baltic,735,Boeing,390,36,SCHEDULED,0
+335,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,18/09/2027 13:59,18/09/2027 15:22,18/09/2027,BT,Air Baltic,733,Boeing,431,100,SCHEDULED,0
+336,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,19/09/2027 21:29,19/09/2027 23:41,19/09/2027,BT,Air Baltic,DH4,De Havilland Canada,397,160,SCHEDULED,0
+337,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,20/09/2027 21:29,20/09/2027 23:26,20/09/2027,BT,Air Baltic,735,Boeing,158,133,SCHEDULED,0
+338,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,21/09/2027 06:15,21/09/2027 08:39,21/09/2027,BT,Air Baltic,73G,Boeing,328,159,SCHEDULED,0
+339,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,21/09/2027 20:30,21/09/2027 21:33,21/09/2027,BT,Air Baltic,DH4,De Havilland Canada,441,106,SCHEDULED,0
+340,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,22/09/2027 16:30,22/09/2027 19:47,22/09/2027,BT,Air Baltic,73G,Boeing,262,13,SCHEDULED,0
+341,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,23/09/2027 05:30,23/09/2027 09:09,23/09/2027,BT,Air Baltic,735,Boeing,198,70,SCHEDULED,0
+342,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,24/09/2027 09:00,24/09/2027 12:08,24/09/2027,BT,Air Baltic,735,Boeing,181,130,SCHEDULED,0
+343,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,24/09/2027 19:30,24/09/2027 21:33,24/09/2027,SK,Scandinavian Airlines System,735,Boeing,434,176,SCHEDULED,0
+344,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,25/09/2027 18:15,25/09/2027 20:35,25/09/2027,BT,Air Baltic,735,Boeing,199,138,SCHEDULED,0
+345,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,26/09/2027 06:29,26/09/2027 08:01,26/09/2027,BT,Air Baltic,735,Boeing,438,59,SCHEDULED,0
+346,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,27/09/2027 16:30,27/09/2027 18:31,27/09/2027,BT,Air Baltic,737,Boeing,134,23,SCHEDULED,0
+347,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,28/09/2027 06:15,28/09/2027 09:51,28/09/2027,BT,Air Baltic,735,Boeing,227,117,SCHEDULED,0
+348,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,29/09/2027 15:15,29/09/2027 17:15,29/09/2027,BT,Air Baltic,735,Boeing,244,129,SCHEDULED,0
+349,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,29/09/2027 10:45,29/09/2027 14:08,29/09/2027,BT,Air Baltic,735,Boeing,126,92,SCHEDULED,0
+350,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,30/09/2027 16:59,30/09/2027 20:12,30/09/2027,BT,Air Baltic,735,Boeing,220,111,SCHEDULED,0
+351,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,01/10/2027 10:45,01/10/2027 13:39,01/10/2027,BT,Air Baltic,735,Boeing,372,6,SCHEDULED,0
+352,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,02/10/2027 10:00,02/10/2027 13:23,02/10/2027,BT,Air Baltic,DH4,De Havilland Canada,357,39,SCHEDULED,0
+353,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,02/10/2027 05:30,02/10/2027 08:17,02/10/2027,SK,Scandinavian Airlines System,735,Boeing,243,146,SCHEDULED,0
+354,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,03/10/2027 07:45,03/10/2027 09:49,03/10/2027,BT,Air Baltic,735,Boeing,438,105,SCHEDULED,0
+355,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,04/10/2027 16:14,04/10/2027 17:39,04/10/2027,BT,Air Baltic,733,Boeing,381,113,SCHEDULED,0
+356,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,05/10/2027 16:45,05/10/2027 20:39,05/10/2027,BT,Air Baltic,DH4,De Havilland Canada,298,158,SCHEDULED,0
+357,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,05/10/2027 13:14,05/10/2027 16:54,05/10/2027,BT,Air Baltic,735,Boeing,409,97,SCHEDULED,0
+358,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,06/10/2027 09:15,06/10/2027 13:00,06/10/2027,BT,Air Baltic,73G,Boeing,263,102,SCHEDULED,0
+359,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,06/10/2027 14:44,06/10/2027 18:31,06/10/2027,BT,Air Baltic,DH4,De Havilland Canada,360,148,SCHEDULED,0
+360,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,07/10/2027 22:30,08/10/2027 01:23,07/10/2027,BT,Air Baltic,73G,Boeing,202,69,SCHEDULED,0
+361,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,08/10/2027 06:29,08/10/2027 10:12,08/10/2027,BT,Air Baltic,735,Boeing,422,99,SCHEDULED,0
+362,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,08/10/2027 21:45,08/10/2027 23:26,08/10/2027,BT,Air Baltic,735,Boeing,276,73,SCHEDULED,0
+363,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,09/10/2027 11:30,09/10/2027 15:06,09/10/2027,SK,Scandinavian Airlines System,735,Boeing,295,93,SCHEDULED,0
+364,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,09/10/2027 16:14,09/10/2027 18:18,09/10/2027,BT,Air Baltic,735,Boeing,260,74,SCHEDULED,0
+365,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,10/10/2027 22:14,11/10/2027 00:17,10/10/2027,BT,Air Baltic,735,Boeing,205,5,SCHEDULED,0
+366,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,11/10/2027 10:59,11/10/2027 13:27,11/10/2027,BT,Air Baltic,737,Boeing,399,180,SCHEDULED,0
+367,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,11/10/2027 09:00,11/10/2027 11:01,11/10/2027,BT,Air Baltic,735,Boeing,249,157,SCHEDULED,0
+368,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,12/10/2027 06:15,12/10/2027 07:32,12/10/2027,BT,Air Baltic,735,Boeing,412,38,SCHEDULED,0
+369,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,12/10/2027 13:00,12/10/2027 14:23,12/10/2027,BT,Air Baltic,735,Boeing,380,49,SCHEDULED,0
+370,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,13/10/2027 13:30,13/10/2027 15:11,13/10/2027,BT,Air Baltic,735,Boeing,366,149,SCHEDULED,0
+371,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,14/10/2027 14:15,14/10/2027 15:29,14/10/2027,BT,Air Baltic,735,Boeing,425,160,SCHEDULED,0
+372,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,15/10/2027 19:59,15/10/2027 21:09,15/10/2027,BT,Air Baltic,DH4,De Havilland Canada,131,162,SCHEDULED,0
+373,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,16/10/2027 13:45,16/10/2027 15:29,16/10/2027,SK,Scandinavian Airlines System,735,Boeing,316,142,SCHEDULED,0
+374,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,17/10/2027 07:00,17/10/2027 10:50,17/10/2027,BT,Air Baltic,735,Boeing,183,57,SCHEDULED,0
+375,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,18/10/2027 06:15,18/10/2027 09:27,18/10/2027,BT,Air Baltic,733,Boeing,316,110,SCHEDULED,0
+376,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,19/10/2027 11:30,19/10/2027 13:36,19/10/2027,BT,Air Baltic,DH4,De Havilland Canada,329,89,SCHEDULED,0
+377,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,20/10/2027 05:15,20/10/2027 09:09,20/10/2027,BT,Air Baltic,735,Boeing,155,62,SCHEDULED,0
+378,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,21/10/2027 19:45,21/10/2027 22:41,21/10/2027,BT,Air Baltic,73G,Boeing,422,51,SCHEDULED,0
+379,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,21/10/2027 12:15,21/10/2027 13:34,21/10/2027,BT,Air Baltic,DH4,De Havilland Canada,279,23,SCHEDULED,0
+380,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,22/10/2027 07:59,22/10/2027 10:14,22/10/2027,BT,Air Baltic,73G,Boeing,221,81,SCHEDULED,0
+381,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,23/10/2027 14:30,23/10/2027 17:44,23/10/2027,BT,Air Baltic,735,Boeing,426,166,SCHEDULED,0
+382,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,23/10/2027 14:15,23/10/2027 17:44,23/10/2027,BT,Air Baltic,735,Boeing,338,75,SCHEDULED,0
+383,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,24/10/2027 21:45,25/10/2027 01:41,24/10/2027,SK,Scandinavian Airlines System,735,Boeing,150,175,SCHEDULED,0
+384,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,24/10/2027 16:14,24/10/2027 20:08,24/10/2027,BT,Air Baltic,735,Boeing,429,88,SCHEDULED,0
+385,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,25/10/2027 06:00,25/10/2027 08:37,25/10/2027,BT,Air Baltic,735,Boeing,295,29,SCHEDULED,0
+386,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,26/10/2027 06:45,26/10/2027 10:30,26/10/2027,BT,Air Baltic,737,Boeing,330,140,SCHEDULED,0
+387,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,27/10/2027 08:30,27/10/2027 11:06,27/10/2027,BT,Air Baltic,735,Boeing,335,28,SCHEDULED,0
+388,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,28/10/2027 10:14,28/10/2027 13:05,28/10/2027,BT,Air Baltic,735,Boeing,443,135,SCHEDULED,0
+389,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,28/10/2027 12:15,28/10/2027 15:18,28/10/2027,BT,Air Baltic,735,Boeing,434,179,SCHEDULED,0
+390,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,29/10/2027 20:30,29/10/2027 22:41,29/10/2027,BT,Air Baltic,735,Boeing,283,131,SCHEDULED,0
+391,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,30/10/2027 10:30,30/10/2027 13:59,30/10/2027,BT,Air Baltic,735,Boeing,372,66,SCHEDULED,0
+392,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,30/10/2027 10:30,30/10/2027 12:29,30/10/2027,BT,Air Baltic,DH4,De Havilland Canada,314,13,SCHEDULED,0
+393,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,31/10/2027 05:44,31/10/2027 06:53,31/10/2027,SK,Scandinavian Airlines System,735,Boeing,296,27,SCHEDULED,0
+394,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,01/11/2027 16:59,01/11/2027 19:18,01/11/2027,BT,Air Baltic,735,Boeing,163,126,SCHEDULED,0
+395,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,01/11/2027 11:30,01/11/2027 13:05,01/11/2027,BT,Air Baltic,733,Boeing,379,114,SCHEDULED,0
+396,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,02/11/2027 11:30,02/11/2027 13:23,02/11/2027,BT,Air Baltic,DH4,De Havilland Canada,156,153,SCHEDULED,0
+397,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,03/11/2027 13:00,03/11/2027 15:38,03/11/2027,BT,Air Baltic,735,Boeing,343,26,SCHEDULED,0
+398,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,04/11/2027 11:30,04/11/2027 14:10,04/11/2027,BT,Air Baltic,73G,Boeing,290,89,SCHEDULED,0
+399,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,05/11/2027 07:14,05/11/2027 10:48,05/11/2027,BT,Air Baltic,DH4,De Havilland Canada,357,27,SCHEDULED,0
+400,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,06/11/2027 07:14,06/11/2027 10:25,06/11/2027,BT,Air Baltic,73G,Boeing,274,54,SCHEDULED,0
+401,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,07/11/2027 04:59,07/11/2027 06:27,07/11/2027,BT,Air Baltic,735,Boeing,334,100,SCHEDULED,0
+402,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,08/11/2027 10:00,08/11/2027 13:02,08/11/2027,BT,Air Baltic,735,Boeing,290,142,SCHEDULED,0
+403,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,08/11/2027 07:14,08/11/2027 10:18,08/11/2027,SK,Scandinavian Airlines System,735,Boeing,324,98,SCHEDULED,0
+404,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,09/11/2027 10:45,09/11/2027 13:09,09/11/2027,BT,Air Baltic,735,Boeing,266,160,SCHEDULED,0
+405,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,09/11/2027 19:00,09/11/2027 21:22,09/11/2027,BT,Air Baltic,735,Boeing,221,79,SCHEDULED,0
+406,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,10/11/2027 12:29,10/11/2027 16:03,10/11/2027,BT,Air Baltic,737,Boeing,439,134,SCHEDULED,0
+407,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,11/11/2027 12:00,11/11/2027 14:10,11/11/2027,BT,Air Baltic,735,Boeing,257,55,SCHEDULED,0
+408,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,11/11/2027 19:00,11/11/2027 21:36,11/11/2027,BT,Air Baltic,735,Boeing,207,23,SCHEDULED,0
+409,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,12/11/2027 08:30,12/11/2027 10:54,12/11/2027,BT,Air Baltic,735,Boeing,158,132,SCHEDULED,0
+410,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,12/11/2027 10:14,12/11/2027 12:51,12/11/2027,BT,Air Baltic,735,Boeing,303,133,SCHEDULED,0
+411,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,13/11/2027 16:45,13/11/2027 18:31,13/11/2027,BT,Air Baltic,735,Boeing,447,105,SCHEDULED,0
+412,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,14/11/2027 11:30,14/11/2027 13:23,14/11/2027,BT,Air Baltic,DH4,De Havilland Canada,242,34,SCHEDULED,0
+413,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,15/11/2027 14:15,15/11/2027 16:20,15/11/2027,SK,Scandinavian Airlines System,735,Boeing,352,132,SCHEDULED,0
+414,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,16/11/2027 12:45,16/11/2027 14:42,16/11/2027,BT,Air Baltic,735,Boeing,280,8,SCHEDULED,0
+415,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,16/11/2027 11:15,16/11/2027 13:52,16/11/2027,BT,Air Baltic,733,Boeing,261,137,SCHEDULED,0
+416,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,17/11/2027 16:00,17/11/2027 19:43,17/11/2027,BT,Air Baltic,DH4,De Havilland Canada,407,28,SCHEDULED,0
+417,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,18/11/2027 05:44,18/11/2027 09:36,18/11/2027,BT,Air Baltic,735,Boeing,301,135,SCHEDULED,0
+418,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,19/11/2027 13:59,19/11/2027 16:18,19/11/2027,BT,Air Baltic,73G,Boeing,197,9,SCHEDULED,0
+419,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,19/11/2027 19:30,19/11/2027 22:32,19/11/2027,BT,Air Baltic,DH4,De Havilland Canada,283,142,SCHEDULED,0
+420,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,20/11/2027 08:30,20/11/2027 10:59,20/11/2027,BT,Air Baltic,73G,Boeing,177,26,SCHEDULED,0
+421,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,20/11/2027 06:15,20/11/2027 08:30,20/11/2027,BT,Air Baltic,735,Boeing,236,136,SCHEDULED,0
+422,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,21/11/2027 12:45,21/11/2027 15:42,21/11/2027,BT,Air Baltic,735,Boeing,374,152,SCHEDULED,0
+423,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,22/11/2027 07:30,22/11/2027 11:03,22/11/2027,SK,Scandinavian Airlines System,735,Boeing,170,116,SCHEDULED,0
+424,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,23/11/2027 05:15,23/11/2027 08:51,23/11/2027,BT,Air Baltic,735,Boeing,298,68,SCHEDULED,0
+425,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,24/11/2027 15:29,24/11/2027 17:08,24/11/2027,BT,Air Baltic,735,Boeing,276,62,SCHEDULED,0
+426,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,24/11/2027 22:45,25/11/2027 01:12,24/11/2027,BT,Air Baltic,737,Boeing,419,84,SCHEDULED,0
+427,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,25/11/2027 19:59,25/11/2027 21:56,25/11/2027,BT,Air Baltic,735,Boeing,263,168,SCHEDULED,0
+428,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,26/11/2027 16:30,26/11/2027 18:22,26/11/2027,BT,Air Baltic,735,Boeing,441,21,SCHEDULED,0
+429,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,26/11/2027 12:45,26/11/2027 15:13,26/11/2027,BT,Air Baltic,735,Boeing,344,142,SCHEDULED,0
+430,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,27/11/2027 12:29,27/11/2027 16:12,27/11/2027,BT,Air Baltic,735,Boeing,308,162,SCHEDULED,0
+431,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,27/11/2027 12:45,27/11/2027 15:18,27/11/2027,BT,Air Baltic,735,Boeing,213,60,SCHEDULED,0
+432,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,28/11/2027 16:30,28/11/2027 17:30,28/11/2027,BT,Air Baltic,DH4,De Havilland Canada,249,34,SCHEDULED,0
+433,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,28/11/2027 09:00,28/11/2027 10:16,28/11/2027,SK,Scandinavian Airlines System,735,Boeing,137,51,SCHEDULED,0
+434,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,29/11/2027 16:30,29/11/2027 20:26,29/11/2027,BT,Air Baltic,735,Boeing,259,34,SCHEDULED,0
+435,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,30/11/2027 07:00,30/11/2027 09:53,30/11/2027,BT,Air Baltic,733,Boeing,142,99,SCHEDULED,0
+436,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,01/12/2027 07:45,01/12/2027 09:45,01/12/2027,BT,Air Baltic,DH4,De Havilland Canada,137,31,SCHEDULED,0
+437,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,02/12/2027 22:14,02/12/2027 23:53,02/12/2027,BT,Air Baltic,735,Boeing,373,173,SCHEDULED,0
+438,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,02/12/2027 18:29,02/12/2027 20:17,02/12/2027,BT,Air Baltic,73G,Boeing,388,135,SCHEDULED,0
+439,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,03/12/2027 22:14,04/12/2027 00:51,03/12/2027,BT,Air Baltic,DH4,De Havilland Canada,142,174,SCHEDULED,0
+440,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,04/12/2027 21:15,05/12/2027 00:54,04/12/2027,BT,Air Baltic,73G,Boeing,421,158,SCHEDULED,0
+441,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,05/12/2027 09:00,05/12/2027 10:39,05/12/2027,BT,Air Baltic,735,Boeing,316,79,SCHEDULED,0
+442,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,06/12/2027 12:29,06/12/2027 15:36,06/12/2027,BT,Air Baltic,735,Boeing,350,9,SCHEDULED,0
+443,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,06/12/2027 15:15,06/12/2027 17:33,06/12/2027,SK,Scandinavian Airlines System,735,Boeing,299,114,SCHEDULED,0
+444,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,07/12/2027 09:00,07/12/2027 12:36,07/12/2027,BT,Air Baltic,735,Boeing,293,18,SCHEDULED,0
+445,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,08/12/2027 14:30,08/12/2027 15:45,08/12/2027,BT,Air Baltic,735,Boeing,338,31,SCHEDULED,0
+446,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,09/12/2027 21:45,09/12/2027 23:33,09/12/2027,BT,Air Baltic,737,Boeing,142,76,SCHEDULED,0
+447,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,10/12/2027 08:15,10/12/2027 11:06,10/12/2027,BT,Air Baltic,735,Boeing,168,96,SCHEDULED,0
+448,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,11/12/2027 11:44,11/12/2027 14:33,11/12/2027,BT,Air Baltic,735,Boeing,399,147,SCHEDULED,0
+449,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,12/12/2027 11:15,12/12/2027 13:45,12/12/2027,BT,Air Baltic,735,Boeing,448,64,SCHEDULED,0
+450,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,13/12/2027 20:15,13/12/2027 23:48,13/12/2027,BT,Air Baltic,735,Boeing,220,17,SCHEDULED,0
+451,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,14/12/2027 22:14,15/12/2027 00:47,14/12/2027,BT,Air Baltic,735,Boeing,149,178,SCHEDULED,0
+452,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,14/12/2027 09:29,14/12/2027 11:28,14/12/2027,BT,Air Baltic,DH4,De Havilland Canada,199,62,SCHEDULED,0
+453,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,15/12/2027 19:59,15/12/2027 23:33,15/12/2027,SK,Scandinavian Airlines System,735,Boeing,332,119,SCHEDULED,0
+454,BT2293,BCN,Barcelona,BCN,Barcelona,ES,Spain,RIX,Riga Intl,RIX,Riga,LV,Latvia,16/12/2027 12:15,16/12/2027 14:23,16/12/2027,BT,Air Baltic,735,Boeing,387,18,SCHEDULED,0
+455,BT2114,CDG,Charles De Gaulle,PAR,Paris,FR,France,RIX,Riga Intl,RIX,Riga,LV,Latvia,17/12/2027 15:29,17/12/2027 19:05,17/12/2027,BT,Air Baltic,733,Boeing,161,164,SCHEDULED,0
+456,BT2155,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,RIX,Riga Intl,RIX,Riga,LV,Latvia,17/12/2027 18:00,17/12/2027 19:56,17/12/2027,BT,Air Baltic,DH4,De Havilland Canada,231,123,SCHEDULED,0
+457,BT2296,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,RIX,Riga Intl,RIX,Riga,LV,Latvia,18/12/2027 07:00,18/12/2027 10:16,18/12/2027,BT,Air Baltic,735,Boeing,343,147,SCHEDULED,0
+458,BT2337,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,RIX,Riga Intl,RIX,Riga,LV,Latvia,19/12/2027 08:44,19/12/2027 12:00,19/12/2027,BT,Air Baltic,73G,Boeing,404,26,SCHEDULED,0
+459,BT2458,OSL,Gardermoen,OSL,Oslo,NO,Norway,RIX,Riga Intl,RIX,Riga,LV,Latvia,20/12/2027 13:59,20/12/2027 15:15,20/12/2027,BT,Air Baltic,DH4,De Havilland Canada,341,8,SCHEDULED,0
+460,BT4359,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,RIX,Riga Intl,RIX,Riga,LV,Latvia,20/12/2027 17:30,20/12/2027 20:08,20/12/2027,BT,Air Baltic,73G,Boeing,166,144,SCHEDULED,0
+461,BT2000,RIX,Riga Intl,RIX,Riga,LV,Latvia,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,21/12/2027 14:30,21/12/2027 17:24,21/12/2027,BT,Air Baltic,735,Boeing,128,22,SCHEDULED,0
+462,BT2161,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,22/12/2027 11:44,22/12/2027 13:23,22/12/2027,BT,Air Baltic,735,Boeing,153,97,SCHEDULED,0
+463,SK2023,RIX,Riga Intl,RIX,Riga,LV,Latvia,ARN,Arlanda,STO,Stockholm,SE,Sweden,22/12/2027 05:44,22/12/2027 07:18,22/12/2027,SK,Scandinavian Airlines System,735,Boeing,274,151,SCHEDULED,0
+464,BT2403,RIX,Riga Intl,RIX,Riga,LV,Latvia,BCN,Barcelona,BCN,Barcelona,ES,Spain,23/12/2027 10:14,23/12/2027 13:09,23/12/2027,BT,Air Baltic,735,Boeing,154,163,SCHEDULED,0
+465,BT2444,RIX,Riga Intl,RIX,Riga,LV,Latvia,CDG,Charles De Gaulle,PAR,Paris,FR,France,24/12/2027 11:15,24/12/2027 12:36,24/12/2027,BT,Air Baltic,735,Boeing,232,157,SCHEDULED,0
+466,BT2205,RIX,Riga Intl,RIX,Riga,LV,Latvia,CPH,Kastrup,CPH,Copenhagen,DK,Denmark,25/12/2027 13:30,25/12/2027 16:39,25/12/2027,BT,Air Baltic,737,Boeing,270,147,SCHEDULED,0
+467,BT2006,RIX,Riga Intl,RIX,Riga,LV,Latvia,FRA,Frankfurt Main,FRA,Frankfurt am Main,DE,Germany,26/12/2027 10:30,26/12/2027 12:06,26/12/2027,BT,Air Baltic,735,Boeing,223,56,SCHEDULED,0
+468,BT2007,RIX,Riga Intl,RIX,Riga,LV,Latvia,HEL,Helsinki Vantaa,HEL,Helsinki,FI,Finland,27/12/2027 16:59,27/12/2027 18:54,27/12/2027,BT,Air Baltic,735,Boeing,162,42,SCHEDULED,0
+469,BT2008,RIX,Riga Intl,RIX,Riga,LV,Latvia,OSL,Gardermoen,OSL,Oslo,NO,Norway,28/12/2027 12:00,28/12/2027 14:12,28/12/2027,BT,Air Baltic,735,Boeing,407,161,SCHEDULED,0
+470,BT2129,RIX,Riga Intl,RIX,Riga,LV,Latvia,TBS,Tbilisi,TBS,Tbilisi,GE,Georgia,29/12/2027 20:44,30/12/2027 00:20,29/12/2027,BT,Air Baltic,735,Boeing,227,58,SCHEDULED,0
+471,BT2270,AMS,Schiphol,AMS,Amsterdam,NL,Netherlands,RIX,Riga Intl,RIX,Riga,LV,Latvia,30/12/2027 16:00,30/12/2027 19:50,30/12/2027,BT,Air Baltic,735,Boeing,322,48,SCHEDULED,0
+472,BT2111,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,30/12/2027 07:45,30/12/2027 09:13,30/12/2027,BT,Air Baltic,DH4,De Havilland Canada,185,115,SCHEDULED,0
+473,SK2092,ARN,Arlanda,STO,Stockholm,SE,Sweden,RIX,Riga Intl,RIX,Riga,LV,Latvia,31/12/2027 22:14,31/12/2027 23:21,31/12/2027,SK,Scandinavian Airlines System,735,Boeing,155,162,SCHEDULED,0
+474,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,05/01/2027 07:15,05/01/2027 08:45,05/01/2027,BT,Air Baltic,735,Boeing,175,123,SCHEDULED,0
+475,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/01/2027 10:00,09/01/2027 13:30,09/01/2027,BT,Air Baltic,735,Boeing,285,108,SCHEDULED,0
+476,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,19/01/2027 07:15,19/01/2027 08:45,19/01/2027,BT,Air Baltic,735,Boeing,160,8,SCHEDULED,0
+477,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/01/2027 10:00,23/01/2027 13:30,23/01/2027,BT,Air Baltic,735,Boeing,440,51,SCHEDULED,0
+478,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,05/02/2027 07:15,05/02/2027 08:45,05/02/2027,BT,Air Baltic,735,Boeing,324,51,SCHEDULED,0
+479,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/02/2027 10:00,09/02/2027 13:30,09/02/2027,BT,Air Baltic,735,Boeing,261,78,SCHEDULED,0
+480,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,19/02/2027 07:15,19/02/2027 08:45,19/02/2027,BT,Air Baltic,735,Boeing,298,50,SCHEDULED,0
+481,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/02/2027 10:00,23/02/2027 13:30,23/02/2027,BT,Air Baltic,735,Boeing,432,24,SCHEDULED,0
+482,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,05/03/2027 07:15,05/03/2027 08:45,05/03/2027,BT,Air Baltic,735,Boeing,447,92,SCHEDULED,0
+483,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/03/2027 10:00,09/03/2027 13:30,09/03/2027,BT,Air Baltic,735,Boeing,250,70,SCHEDULED,0
+484,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,19/03/2027 07:15,19/03/2027 08:45,19/03/2027,BT,Air Baltic,735,Boeing,274,22,SCHEDULED,0
+485,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/03/2027 10:00,23/03/2027 13:30,23/03/2027,BT,Air Baltic,735,Boeing,337,63,SCHEDULED,0
+486,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,05/04/2027 07:15,05/04/2027 08:45,05/04/2027,BT,Air Baltic,735,Boeing,200,91,SCHEDULED,0
+487,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/04/2027 10:00,09/04/2027 13:30,09/04/2027,BT,Air Baltic,735,Boeing,323,121,SCHEDULED,0
+488,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,19/04/2027 07:15,19/04/2027 08:45,19/04/2027,BT,Air Baltic,735,Boeing,297,61,SCHEDULED,0
+489,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/04/2027 10:00,23/04/2027 13:30,23/04/2027,BT,Air Baltic,735,Boeing,315,46,SCHEDULED,0
+490,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,05/05/2027 07:15,05/05/2027 08:45,05/05/2027,BT,Air Baltic,735,Boeing,359,100,SCHEDULED,0
+491,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/05/2027 10:00,09/05/2027 13:30,09/05/2027,BT,Air Baltic,735,Boeing,218,20,SCHEDULED,0
+492,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,19/05/2027 07:15,19/05/2027 08:45,19/05/2027,BT,Air Baltic,735,Boeing,281,36,SCHEDULED,0
+493,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/05/2027 10:00,23/05/2027 13:30,23/05/2027,BT,Air Baltic,735,Boeing,286,126,SCHEDULED,0
+494,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,05/06/2027 07:15,05/06/2027 08:45,05/06/2027,BT,Air Baltic,735,Boeing,252,30,SCHEDULED,0
+495,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/06/2027 10:00,09/06/2027 13:30,09/06/2027,BT,Air Baltic,735,Boeing,317,27,SCHEDULED,0
+496,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,19/06/2027 07:15,19/06/2027 08:45,19/06/2027,BT,Air Baltic,735,Boeing,260,111,SCHEDULED,0
+497,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/06/2027 10:00,23/06/2027 13:30,23/06/2027,BT,Air Baltic,735,Boeing,210,74,SCHEDULED,0
+498,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,05/07/2027 07:15,05/07/2027 08:45,05/07/2027,BT,Air Baltic,735,Boeing,421,23,SCHEDULED,0
+499,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/07/2027 10:00,09/07/2027 13:30,09/07/2027,BT,Air Baltic,735,Boeing,154,130,SCHEDULED,0
+500,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,19/07/2027 07:15,19/07/2027 08:45,19/07/2027,BT,Air Baltic,735,Boeing,160,112,SCHEDULED,0
+501,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/07/2027 10:00,23/07/2027 13:30,23/07/2027,BT,Air Baltic,735,Boeing,237,60,SCHEDULED,0
+502,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,05/08/2027 07:15,05/08/2027 08:45,05/08/2027,BT,Air Baltic,735,Boeing,138,34,SCHEDULED,0
+503,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/08/2027 10:00,09/08/2027 13:30,09/08/2027,BT,Air Baltic,735,Boeing,395,12,SCHEDULED,0
+504,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,19/08/2027 07:15,19/08/2027 08:45,19/08/2027,BT,Air Baltic,735,Boeing,275,28,SCHEDULED,0
+505,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/08/2027 10:00,23/08/2027 13:30,23/08/2027,BT,Air Baltic,735,Boeing,419,35,SCHEDULED,0
+506,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,05/09/2027 07:15,05/09/2027 08:45,05/09/2027,BT,Air Baltic,735,Boeing,432,38,SCHEDULED,0
+507,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/09/2027 10:00,09/09/2027 13:30,09/09/2027,BT,Air Baltic,735,Boeing,127,38,SCHEDULED,0
+508,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,19/09/2027 07:15,19/09/2027 08:45,19/09/2027,BT,Air Baltic,735,Boeing,292,120,SCHEDULED,0
+509,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/09/2027 10:00,23/09/2027 13:30,23/09/2027,BT,Air Baltic,735,Boeing,134,6,SCHEDULED,0
+510,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,05/10/2027 07:15,05/10/2027 08:45,05/10/2027,BT,Air Baltic,735,Boeing,441,90,SCHEDULED,0
+511,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/10/2027 10:00,09/10/2027 13:30,09/10/2027,BT,Air Baltic,735,Boeing,382,78,SCHEDULED,0
+512,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,19/10/2027 07:15,19/10/2027 08:45,19/10/2027,BT,Air Baltic,735,Boeing,444,100,SCHEDULED,0
+513,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/10/2027 10:00,23/10/2027 13:30,23/10/2027,BT,Air Baltic,735,Boeing,376,103,SCHEDULED,0
+514,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,05/11/2027 07:15,05/11/2027 08:45,05/11/2027,BT,Air Baltic,735,Boeing,366,123,SCHEDULED,0
+515,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/11/2027 10:00,09/11/2027 13:30,09/11/2027,BT,Air Baltic,735,Boeing,356,52,SCHEDULED,0
+516,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,19/11/2027 07:15,19/11/2027 08:45,19/11/2027,BT,Air Baltic,735,Boeing,225,102,SCHEDULED,0
+517,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/11/2027 10:00,23/11/2027 13:30,23/11/2027,BT,Air Baltic,735,Boeing,364,73,SCHEDULED,0
+518,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,05/12/2027 07:15,05/12/2027 08:45,05/12/2027,BT,Air Baltic,735,Boeing,243,11,SCHEDULED,0
+519,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,09/12/2027 10:00,09/12/2027 13:30,09/12/2027,BT,Air Baltic,735,Boeing,447,44,SCHEDULED,0
+520,BT2601,RIX,Riga Intl,RIX,Riga,LV,Latvia,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,19/12/2027 07:15,19/12/2027 08:45,19/12/2027,BT,Air Baltic,735,Boeing,366,71,SCHEDULED,0
+521,BT2602,BRU,Brussels Natl,BRU,Brussels,BE,Belgium,RIX,Riga Intl,RIX,Riga,LV,Latvia,23/12/2027 10:00,23/12/2027 13:30,23/12/2027,BT,Air Baltic,735,Boeing,229,97,SCHEDULED,0

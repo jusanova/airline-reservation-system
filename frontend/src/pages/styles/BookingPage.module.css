@@ -1,0 +1,210 @@
+.page {
+  min-height: 100vh;
+  background: #f7fbff;
+  color: #111827;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+/* Normal website width */
+.container {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+/* Header */
+.header {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  background: transparent;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+/* HERO / BOOKING HEADER */
+.hero {
+  background: linear-gradient(180deg, #eaf4ff 0%, #f7fbff 70%);
+  padding: 40px 0 32px;
+  border-bottom: 1px solid rgba(17, 24, 39, 0.06);
+}
+
+.heroTitle {
+  font-size: 40px;
+  margin: 0 0 8px;
+}
+
+.heroMeta {
+  color: #4b5563;
+  font-size: 14px;
+}
+
+/* Main content spacing */
+.content {
+  padding: 32px 0 64px;
+  display: grid;
+  gap: 28px;
+}
+
+/* Section card */
+.card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(17, 24, 39, 0.04);
+}
+
+.card h3 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.card h4 {
+  margin: 16px 0 8px;
+  font-size: 16px;
+}
+
+/* Passenger list */
+.passengerList {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.passengerItem {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+  background: #fff;
+}
+
+.passengerItem:hover {
+  background: #f1f5f9;
+}
+
+.passengerItemActive {
+  border-color: #2563eb;
+  background: #eff6ff;
+  font-weight: 700;
+}
+
+/* Buttons */
+.primaryBtn {
+  height: 44px;
+  border: none;
+  border-radius: 12px;
+  background: #f59e0b;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.primaryBtn:hover {
+  background: #d97706;
+}
+
+.secondaryBtn {
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.secondaryBtn:hover {
+  background: #1d4ed8;
+}
+
+.secondaryBtn:disabled,
+.primaryBtn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Passenger form */
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.formGrid input,
+.formGrid select {
+  height: 44px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.formGrid input:focus,
+.formGrid select:focus {
+  outline: none;
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 3px rgba(147, 197, 253, 0.35);
+}
+
+/* Booking summary table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.table th {
+  text-align: left;
+  font-size: 13px;
+  color: #6b7280;
+  padding-bottom: 8px;
+}
+
+.table td {
+  padding: 10px 0;
+  border-top: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.table td:last-child,
+.table th:last-child {
+  text-align: right;
+}
+
+/* Total */
+.totalRow {
+  margin-top: 14px;
+  font-size: 18px;
+  font-weight: 800;
+  text-align: right;
+}
+
+/* Success / error */
+.success {
+  color: #15803d;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.error {
+  color: #b91c1c;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroTitle {
+    font-size: 32px;
+  }
+}
