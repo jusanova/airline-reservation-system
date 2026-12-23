@@ -20,6 +20,14 @@ public class AirportController {
 
     private final AirportService service;
 
+    @GetMapping("/suggest")
+    public ResponseEntity<List<AirportDTO>> suggest(
+            @RequestParam(name = "q") String query,
+            @RequestParam(name = "limit", defaultValue = "8") int limit
+    ) {
+        return ResponseEntity.ok(service.suggest(query, limit));
+    }
+
     @GetMapping("/{airportId}")
     public ResponseEntity<AirportDTO> getAirportById(@PathVariable Long airportId) {
         return ResponseEntity.ok(service.getAirportById(airportId));

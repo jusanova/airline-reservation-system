@@ -13,6 +13,7 @@ import com.learning.airline_reservation_system.application.exceptions.ResourceAl
 import com.learning.airline_reservation_system.application.exceptions.ResourceNotFoundException;
 import com.learning.airline_reservation_system.application.mappers.AirportMapper;
 import lombok.RequiredArgsConstructor;
+import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -40,6 +41,22 @@ public class AirportService {
         return mapper.toDto(airport);
     }
 
+
+    @Transactional(readOnly = true)
+    public List<AirportDTO> suggest(String query, int limit) {
+        if (query == null) {
+            return List.of();
+        }
+        // strip LIKE wildcards so user input is matched literally
+        String term = query.trim().toLowerCase().replaceAll("[%_\\\\]", "");
+        if (term.length() < 2) {
+            return List.of();
+        }
+        int size = Math.max(1, Math.min(limit, 20));
+        return airportRepository.suggest(term, term + "%", "%" + term + "%", PageRequest.of(0, size)).stream()
+                .map(mapper::toDto)
+                .toList();
+    }
 
     public List<AirportDTO> search(String name, String iata, String icao, Long cityId, Long countryId) {
         return searchService.search(name, iata, icao, cityId, countryId).stream()

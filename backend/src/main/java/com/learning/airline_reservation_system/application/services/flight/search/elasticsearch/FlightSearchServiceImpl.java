@@ -24,6 +24,8 @@ import java.util.Objects;
 
 import co.elastic.clients.elasticsearch.core.SearchResponse;
 import co.elastic.clients.elasticsearch._types.FieldValue;
+import co.elastic.clients.elasticsearch._types.aggregations.CalendarInterval;
+import co.elastic.clients.elasticsearch._types.aggregations.DateHistogramBucket;
 
 
 @Service
@@ -146,5 +148,53 @@ public class FlightSearchServiceImpl implements FlightSearchService {
                 searchOneWay(destination, origin, ret).flights();
 
         return new RoundTripResultDTO(outbound, inbound);
+    }
+
+    @Override
+    public List<LocalDate> findAvailableDates(String origin, String destination) {
+        List<FieldValue> originValues = locationResolver.resolveToAirportCodes(origin).stream()
+                .map(FieldValue::of)
+                .toList();
+        List<FieldValue> destinationValues = locationResolver.resolveToAirportCodes(destination).stream()
+                .map(FieldValue::of)
+                .toList();
+
+        String fromStr = LocalDate.now().atStartOfDay().format(ES_DATE_TIME);
+
+        SearchResponse<Void> response;
+        try {
+            response = client.search(s -> s
+                            .index(INDEX)
+                            .size(0)
+                            .query(q -> q.bool(b -> b
+                                    .filter(f -> f.terms(t -> t
+                                            .field("originAirportCode")
+                                            .terms(v -> v.value(originValues))
+                                    ))
+                                    .filter(f -> f.terms(t -> t
+                                            .field("destinationAirportCode")
+                                            .terms(v -> v.value(destinationValues))
+                                    ))
+                                    .filter(f -> f.range(r -> r.date(d -> d
+                                            .field("departureTime")
+                                            .gte(fromStr)
+                                    )))
+                            ))
+                            .aggregations("dates", a -> a.dateHistogram(h -> h
+                                    .field("departureTime")
+                                    .calendarInterval(CalendarInterval.Day)
+                                    .format("yyyy-MM-dd")
+                                    .minDocCount(1)
+                            )),
+                    Void.class);
+        } catch (IOException e) {
+            throw new RuntimeException(e);
+        }
+
+        return response.aggregations().get("dates").dateHistogram().buckets().array().stream()
+                .map(DateHistogramBucket::keyAsString)
+                .filter(Objects::nonNull)
+                .map(LocalDate::parse)
+                .toList();
     }
 }

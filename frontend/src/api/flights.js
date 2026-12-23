@@ -15,3 +15,7 @@ export function searchRoundTrip(origin, destination, departure, returnDate) {
 export function getFlightById(flightId) {
   return http.get(`/flights/${flightId}`);
 }
+
+export function getAvailableDates(origin, destination, signal) {
+  return http.get("/flights/available-dates", { params: { origin, destination }, signal });
+}

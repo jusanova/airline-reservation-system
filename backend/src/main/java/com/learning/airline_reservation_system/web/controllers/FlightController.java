@@ -11,6 +11,7 @@ import org.springframework.web.bind.annotation.*;
 import org.springframework.web.util.UriComponentsBuilder;
 
 import java.time.LocalDate;
+import java.util.List;
 
 @RestController
 @RequestMapping("/flights")
@@ -23,6 +24,14 @@ public class FlightController {
     @GetMapping("/{flightId}")
     public ResponseEntity<FlightDTO> getFlightById(@PathVariable Long flightId) {
         return ResponseEntity.ok(service.getFlightById(flightId));
+    }
+
+    @GetMapping("/available-dates")
+    public ResponseEntity<List<LocalDate>> getAvailableDates(
+            @RequestParam String origin,
+            @RequestParam String destination
+    ) {
+        return ResponseEntity.ok(searchService.findAvailableDates(origin, destination));
     }
 
     @GetMapping("/transport/{origin}/{destination}/{departure}/{returnDate}")
