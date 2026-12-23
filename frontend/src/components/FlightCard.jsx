@@ -50,6 +50,11 @@ function FlightCard({ flight, selected = false, actionLabel = "Select", onAction
       <div className={styles.priceCol}>
         <span className={styles.priceLabel}>per person</span>
         <span className={styles.price}>{formatPrice(flight.price)}</span>
+        {flight.availableSeats != null && flight.availableSeats <= 9 && (
+          <span className={styles.seatsLeft}>
+            {flight.availableSeats === 1 ? "Last seat!" : `Only ${flight.availableSeats} seats left`}
+          </span>
+        )}
         <button
           type="button"
           className={`${styles.action} ${selected ? styles.actionSelected : ""}`}

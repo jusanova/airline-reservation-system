@@ -1,4 +1,25 @@
 services:
+  # PostgreSQL: on the first start (empty volume) it creates the schema and loads the CSV data.
+  # To reload from scratch: docker compose down -v && docker compose up -d
+  postgres:
+    image: postgres:17
+    container_name: airline-postgres
+    environment:
+      - POSTGRES_DB=airline-reservation-system
+      - POSTGRES_USER=${DB_USERNAME:-postgres}
+      - POSTGRES_PASSWORD=${DB_PASSWORD:-password}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+      - ./backend/src/main/resources/create.sql:/docker-entrypoint-initdb.d/01-create.sql:ro
+      - ./backend/src/main/resources/db/load-data.sql:/docker-entrypoint-initdb.d/02-load-data.sql:ro
+      - ./backend/src/main/resources/data:/data:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d airline-reservation-system"]
+      interval: 5s
+      retries: 20
+
   elasticsearch:
     image: docker.elastic.co/elasticsearch/elasticsearch:8.18.0
     container_name: airline-elasticsearch
@@ -27,6 +48,7 @@ services:
       - elk
 
 volumes:
+  pg-data:
   es-data:
 
 networks:

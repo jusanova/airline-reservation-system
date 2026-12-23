@@ -80,6 +80,15 @@ public class GlobalExceptionHandler {
         );
     }
 
+    @ExceptionHandler(NoSeatsAvailableException.class)
+    public ResponseEntity<Map<String, Object>> handleNoSeatsAvailable(NoSeatsAvailableException ex) {
+        return buildResponse(
+                HttpStatus.CONFLICT,
+                "Flight is full",
+                ex.getMessage()
+        );
+    }
+
     @ExceptionHandler(StatusInvalidException.class)
     public ResponseEntity<Map<String, Object>> handleStatusInvalid(StatusInvalidException ex) {
         return buildResponse(

@@ -98,6 +98,11 @@ public class FlightSearchServiceImpl implements FlightSearchService {
                                             .terms(v -> v.value(destinationValues))
                                     ))
                                     .must(m -> m.range(rangeQuery))
+                                    // sold-out flights are not offered
+                                    .filter(f -> f.range(r -> r.number(n -> n
+                                            .field("availableSeats")
+                                            .gt(0.0)
+                                    )))
                             )),
                     FlightSearchDocument.class);
         } catch (IOException e) {
@@ -178,6 +183,10 @@ public class FlightSearchServiceImpl implements FlightSearchService {
                                     .filter(f -> f.range(r -> r.date(d -> d
                                             .field("departureTime")
                                             .gte(fromStr)
+                                    )))
+                                    .filter(f -> f.range(r -> r.number(n -> n
+                                            .field("availableSeats")
+                                            .gt(0.0)
                                     )))
                             ))
                             .aggregations("dates", a -> a.dateHistogram(h -> h

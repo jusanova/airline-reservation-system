@@ -10,10 +10,10 @@ import java.time.LocalDate;
 
 public record CreatePassengerRequest(
 
-        @ValidName(message = "Firstname is required.")
+        @ValidName(message = "First name may contain only letters, spaces, hyphens and apostrophes.")
         String firstname,
 
-        @ValidName(message = "Lastname is required.")
+        @ValidName(message = "Last name may contain only letters, spaces, hyphens and apostrophes.")
         String lastname,
 
         @PastOrPresent(message = "Birth date cannot exceed the current date.")
@@ -27,7 +27,7 @@ public record CreatePassengerRequest(
         @Positive(message = "Country ID must be positive.")
         Long countryId,
 
-        @ValidPassport(message = "Passport number is required.")
+        @ValidPassport(message = "Passport number must be 6-9 letters or digits.")
         String passportNumber,
 
         @FutureOrPresent
@@ -35,4 +35,9 @@ public record CreatePassengerRequest(
         @NotNull(message = "Document expiry date is required.")
         LocalDate documentExpDate
 ) {
+    public CreatePassengerRequest {
+        firstname = firstname == null ? null : firstname.strip();
+        lastname = lastname == null ? null : lastname.strip();
+        passportNumber = passportNumber == null ? null : passportNumber.strip().toUpperCase();
+    }
 }

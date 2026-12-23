@@ -13,5 +13,6 @@ public record FlightSearchItemDTO(
         String airlineCode,
         String airlineName,
         BigDecimal price,
-        boolean direct
+        boolean direct,
+        Integer availableSeats
 ) {}

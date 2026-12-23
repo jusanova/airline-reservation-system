@@ -35,11 +35,27 @@ const STATUS_STYLE = {
   CANCELED: "statusCanceled",
 };
 
-/** Message from the API error body if it has one, otherwise the fallback. */
+/**
+ * Readable text from an API error. Validation errors arrive as
+ * { message: { field: "text", ... } }, so objects are flattened, never rendered directly.
+ */
 function apiMessage(err, fallback) {
   const data = err?.response?.data;
   if (typeof data === "string" && data.trim()) return data;
-  return data?.message || data?.error || fallback;
+  const message = data?.message;
+  if (typeof message === "string" && message.trim()) return message;
+  if (message && typeof message === "object") {
+    const parts = Object.values(message).filter((v) => typeof v === "string");
+    if (parts.length) return parts.join(" ");
+  }
+  if (typeof data?.error === "string") return data.error;
+  return fallback;
+}
+
+/** Per-field validation messages ({ firstname: "..." }) or an empty object. */
+function apiFieldErrors(err) {
+  const message = err?.response?.data?.message;
+  return message && typeof message === "object" ? message : {};
 }
 
 function initials(p) {
@@ -96,6 +112,7 @@ function BookingPage() {
   const [success, setSuccess] = useState(null);
 
   const [form, setForm] = useState(EMPTY_FORM);
+  const [fieldErrors, setFieldErrors] = useState({});
   const today = toIsoDate(new Date());
 
   /* =========================
@@ -143,7 +160,16 @@ function BookingPage() {
     return `${d}/${m}/${y}`;
   };
 
-  const setField = (name) => (e) => setForm((f) => ({ ...f, [name]: e.target.value }));
+  const setField = (name, transform = (v) => v) => (e) => {
+    const value = transform(e.target.value);
+    setForm((f) => ({ ...f, [name]: value }));
+    setFieldErrors((errs) => (errs[name] ? { ...errs, [name]: undefined } : errs));
+  };
+
+  const fieldError = (name) =>
+    typeof fieldErrors[name] === "string" ? (
+      <small className={styles.fieldError}>{fieldErrors[name]}</small>
+    ) : null;
 
   const flash = (message) => {
     setActionError(null);
@@ -157,6 +183,7 @@ function BookingPage() {
   const handleCreatePassenger = async (e) => {
     e.preventDefault();
     setActionError(null);
+    setFieldErrors({});
     setSuccess(null);
     setBusyCreate(true);
 
@@ -176,7 +203,13 @@ function BookingPage() {
       setForm(EMPTY_FORM);
       flash(`${res.data.firstname} ${res.data.lastname} saved. Add them to the booking above.`);
     } catch (err) {
-      setActionError(apiMessage(err, "Couldn't save the passenger. Please check the details."));
+      const errors = apiFieldErrors(err);
+      setFieldErrors(errors);
+      setActionError(
+        Object.keys(errors).length
+          ? "Please correct the highlighted fields."
+          : apiMessage(err, "Couldn't save the passenger. Please check the details.")
+      );
     } finally {
       setBusyCreate(false);
     }
@@ -367,15 +400,17 @@ function BookingPage() {
               </div>
 
               <div className={styles.formGrid}>
-                <label className={styles.field}>
+                <label className={`${styles.field} ${fieldErrors.firstname ? styles.fieldInvalid : ""}`}>
                   <span>First name</span>
                   <input value={form.firstname} onChange={setField("firstname")} required />
+                  {fieldError("firstname")}
                 </label>
-                <label className={styles.field}>
+                <label className={`${styles.field} ${fieldErrors.lastname ? styles.fieldInvalid : ""}`}>
                   <span>Last name</span>
                   <input value={form.lastname} onChange={setField("lastname")} required />
+                  {fieldError("lastname")}
                 </label>
-                <label className={styles.field}>
+                <label className={`${styles.field} ${fieldErrors.dateOfBirth ? styles.fieldInvalid : ""}`}>
                   <span>Date of birth</span>
                   <input
                     type="date"
@@ -384,8 +419,9 @@ function BookingPage() {
                     onChange={setField("dateOfBirth")}
                     required
                   />
+                  {fieldError("dateOfBirth")}
                 </label>
-                <label className={styles.field}>
+                <label className={`${styles.field} ${fieldErrors.gender ? styles.fieldInvalid : ""}`}>
                   <span>Gender</span>
                   <select value={form.gender} onChange={setField("gender")} required>
                     <option value="">Select</option>
@@ -395,8 +431,9 @@ function BookingPage() {
                       </option>
                     ))}
                   </select>
+                  {fieldError("gender")}
                 </label>
-                <label className={styles.field}>
+                <label className={`${styles.field} ${fieldErrors.countryId ? styles.fieldInvalid : ""}`}>
                   <span>Nationality</span>
                   <select value={form.countryId} onChange={setField("countryId")} required>
                     <option value="">Select country</option>
@@ -406,16 +443,19 @@ function BookingPage() {
                       </option>
                     ))}
                   </select>
+                  {fieldError("countryId")}
                 </label>
-                <label className={styles.field}>
+                <label className={`${styles.field} ${fieldErrors.passportNumber ? styles.fieldInvalid : ""}`}>
                   <span>Passport number</span>
                   <input
                     value={form.passportNumber}
-                    onChange={setField("passportNumber")}
+                    onChange={setField("passportNumber", (v) => v.toUpperCase())}
+                    autoCapitalize="characters"
                     required
                   />
+                  {fieldError("passportNumber")}
                 </label>
-                <label className={styles.field}>
+                <label className={`${styles.field} ${fieldErrors.documentExpDate ? styles.fieldInvalid : ""}`}>
                   <span>Document expiry date</span>
                   <input
                     type="date"
@@ -424,6 +464,7 @@ function BookingPage() {
                     onChange={setField("documentExpDate")}
                     required
                   />
+                  {fieldError("documentExpDate")}
                 </label>
               </div>
 
@@ -435,9 +476,22 @@ function BookingPage() {
 
           {!isPending && (
             <section className={`${styles.card} ${styles.confirmed}`}>
-              <span className={styles.confirmedIcon} aria-hidden="true">✓</span>
-              <h2>You're all set</h2>
-              <p>Booking {shortRef} is {booking.status.toLowerCase()}.</p>
+              {booking.status === "CANCELED" ? (
+                <>
+                  <span className={`${styles.confirmedIcon} ${styles.canceledIcon}`} aria-hidden="true">✕</span>
+                  <h2>This booking is no longer active</h2>
+                  <p>
+                    Booking {shortRef} was canceled. Unpaid bookings expire after 30 minutes and
+                    their seats are released.
+                  </p>
+                </>
+              ) : (
+                <>
+                  <span className={styles.confirmedIcon} aria-hidden="true">✓</span>
+                  <h2>You're all set</h2>
+                  <p>Booking {shortRef} is {booking.status.toLowerCase()}.</p>
+                </>
+              )}
               <Link to="/" className={styles.secondaryBtn}>
                 Search another flight
               </Link>

@@ -194,6 +194,13 @@
   margin-bottom: 10px;
 }
 
+.seatsLeft {
+  margin: -8px 0 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--warning);
+}
+
 .action {
   width: 100%;
   height: 40px;

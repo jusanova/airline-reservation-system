@@ -2,10 +2,13 @@ spring:
   application:
     name: airline-reservation-system
   datasource:
-    url: jdbc:postgresql://localhost:5432/airline-reservation-system
-    username: postgres
-    password: password
+    # Local-dev defaults match docker-compose.yml; override with environment variables elsewhere
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/airline-reservation-system}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:password}
     driverClassName: org.postgresql.Driver
+  elasticsearch:
+    uris: ${ELASTICSEARCH_URL:http://localhost:9200}
   jpa:
     show-sql: true
     properties:
@@ -15,3 +18,8 @@ spring:
     level:
       org.hibernate.SQL: debug
       org.hibernate.type.descriptor.sql.BasicBinder: trace
+
+# Unpaid (PENDING) bookings are canceled after this long and their seats released
+booking:
+  pending-ttl: PT30M
+  expiry-check-interval: PT1M

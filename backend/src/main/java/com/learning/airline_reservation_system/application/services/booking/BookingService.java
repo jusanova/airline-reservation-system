@@ -1,8 +1,9 @@
 package com.learning.airline_reservation_system.application.services.booking;
 
+import com.learning.airline_reservation_system.application.exceptions.NoSeatsAvailableException;
 import com.learning.airline_reservation_system.application.exceptions.ResourceNotFoundException;
 import com.learning.airline_reservation_system.application.mappers.BookingMapper;
-import com.learning.airline_reservation_system.application.services.payment.PaymentService;
+import com.learning.airline_reservation_system.application.services.flight.events.publishers.FlightEventPublisher;
 import com.learning.airline_reservation_system.persistence.dtos.booking.BookingDTO;
 import com.learning.airline_reservation_system.persistence.dtos.booking.BookingItemDTO;
 import com.learning.airline_reservation_system.persistence.dtos.booking.CreateBookingItemRequest;
@@ -19,6 +20,8 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.time.LocalDateTime;
+import java.util.List;
 import java.util.UUID;
 
 @Service
@@ -33,6 +36,7 @@ public class BookingService {
     private final PassengerRepository passengerRepository;
 
     private final BookingValidationService validationService;
+    private final FlightEventPublisher flightEventPublisher;
 
     private final BookingMapper mapper;
 
@@ -64,6 +68,8 @@ public class BookingService {
                 flight.getId(),
                 booking
         );
+
+        reserveSeat(flight);
 
         BookingItem item = mapper.createEntity(request);
         item.setBooking(booking);
@@ -124,6 +130,9 @@ public class BookingService {
                 booking
         );
 
+        reserveSeat(flight);
+        releaseSeat(item.getFlight());
+
         item.setFlight(flight);
         item.calculatePrice();
         return mapper.toItemDto(item);
@@ -135,9 +144,9 @@ public class BookingService {
         Booking booking = fetchBooking(bookingId);
         validationService.assertBookingIsPending(booking);
 
-        if (!booking.removeItem(itemId)) {
-            throw new ResourceNotFoundException(BOOKING_ITEM_NOT_FOUND);
-        }
+        BookingItem item = fetchItem(booking, itemId);
+        releaseSeat(item.getFlight());
+        booking.removeItem(itemId);
     }
 
 
@@ -147,6 +156,7 @@ public class BookingService {
         Booking booking = fetchBooking(bookingId);
         validationService.assertBookingIsPending(booking);
 
+        releaseSeats(booking);
         booking.clearItems();
     }
 
@@ -154,9 +164,48 @@ public class BookingService {
     @Transactional
     public void deleteBooking(UUID bookingId) {
         Booking booking = fetchBooking(bookingId);
+        // Give seats back unless they were already released or the trip is over
+        if (booking.getStatus() == BookingStatus.PENDING || booking.getStatus() == BookingStatus.CONFIRMED) {
+            releaseSeats(booking);
+        }
         booking.setStatus(BookingStatus.CANCELED);
     }
 
+
+    /**
+     * Cancels PENDING bookings created before {@code cutoff} and gives their seats back,
+     * so abandoned (never paid) bookings don't block seats forever.
+     *
+     * @return number of bookings canceled
+     */
+    @Transactional
+    public int expirePendingBookings(LocalDateTime cutoff) {
+        List<Booking> stale = bookingRepository.findByStatusAndBookingDateBefore(BookingStatus.PENDING, cutoff);
+        stale.forEach(booking -> {
+            releaseSeats(booking);
+            booking.setStatus(BookingStatus.CANCELED);
+        });
+        return stale.size();
+    }
+
+    private void reserveSeat(Flight flight) {
+        if (flightRepository.reserveSeat(flight.getId()) == 0) {
+            throw new NoSeatsAvailableException(flight.getFlightNumber());
+        }
+        flightEventPublisher.publishUpdated(flight.getId());
+    }
+
+    private void releaseSeat(Flight flight) {
+        flightRepository.releaseSeat(flight.getId());
+        flightEventPublisher.publishUpdated(flight.getId());
+    }
+
+    private void releaseSeats(Booking booking) {
+        List<Flight> flights = booking.getBookingItems().stream()
+                .map(BookingItem::getFlight)
+                .toList();
+        flights.forEach(this::releaseSeat);
+    }
 
     private Booking fetchBooking(UUID bookingId) {
         return bookingRepository.findById(bookingId)

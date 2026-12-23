@@ -10,7 +10,7 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
-@Document(indexName = "flights")
+@Document(indexName = "flights", createIndex = false) // index + mapping are created by FlightSearchIndexInitializer
 @Getter @Setter
 public class FlightSearchDocument {
 

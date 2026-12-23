@@ -12,7 +12,8 @@ public class ValidNameValidator  implements ConstraintValidator<ValidName, Strin
             return false;
         }
 
-        String nameRegex = "^[A-Za-z]+([ '-][A-Za-z]+)*$";
+        // Any alphabet incl. diacritics (Jānis Bērziņš), words joined by space, hyphen or apostrophe
+        String nameRegex = "^\\p{L}+([ '’-]\\p{L}+)*$";
         return value.matches(nameRegex);
     }
 }

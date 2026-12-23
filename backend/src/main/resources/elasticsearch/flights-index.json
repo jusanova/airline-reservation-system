@@ -1,0 +1,84 @@
+{
+  "mappings": {
+    "properties": {
+      "aircraftManufacturer": {
+        "type": "keyword"
+      },
+      "aircraftModel": {
+        "type": "keyword"
+      },
+      "airlineCode": {
+        "type": "keyword"
+      },
+      "airlineName": {
+        "type": "keyword"
+      },
+      "arrivalTime": {
+        "type": "date",
+        "format": "dd/MM/yyyy HH:mm"
+      },
+      "availableSeats": {
+        "type": "long"
+      },
+      "departureDate": {
+        "type": "date",
+        "format": "dd/MM/yyyy"
+      },
+      "departureTime": {
+        "type": "date",
+        "format": "dd/MM/yyyy HH:mm"
+      },
+      "destinationAirportCode": {
+        "type": "keyword"
+      },
+      "destinationAirportName": {
+        "type": "keyword"
+      },
+      "destinationCityCode": {
+        "type": "keyword"
+      },
+      "destinationCityName": {
+        "type": "keyword"
+      },
+      "destinationCountryCode": {
+        "type": "keyword"
+      },
+      "destinationCountryName": {
+        "type": "keyword"
+      },
+      "flightNumber": {
+        "type": "keyword"
+      },
+      "id": {
+        "type": "long"
+      },
+      "originAirportCode": {
+        "type": "keyword"
+      },
+      "originAirportName": {
+        "type": "keyword"
+      },
+      "originCityCode": {
+        "type": "keyword"
+      },
+      "originCityName": {
+        "type": "keyword"
+      },
+      "originCountryCode": {
+        "type": "keyword"
+      },
+      "originCountryName": {
+        "type": "keyword"
+      },
+      "price": {
+        "type": "float"
+      },
+      "status": {
+        "type": "keyword"
+      },
+      "stops": {
+        "type": "long"
+      }
+    }
+  }
+}
