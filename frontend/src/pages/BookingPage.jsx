@@ -1,12 +1,50 @@
 import { useEffect, useMemo, useState } from "react";
-import { useParams, useSearchParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 
 import { getBookingById, addItemToBooking } from "../api/bookings";
 import { getPassengers, createPassenger } from "../api/passengers";
 import { initiatePayment } from "../api/payments";
 import { getCountries } from "../api/countries";
+import SiteHeader from "../components/SiteHeader";
+import { toIsoDate } from "../utils/dates";
+import { formatPrice } from "../utils/money";
 
+import layout from "./styles/PageLayout.module.css";
 import styles from "./styles/BookingPage.module.css";
+
+const EMPTY_FORM = {
+  firstname: "",
+  lastname: "",
+  dateOfBirth: "",
+  gender: "",
+  countryId: "",
+  passportNumber: "",
+  documentExpDate: "",
+};
+
+const GENDERS = [
+  ["MALE", "Male"],
+  ["FEMALE", "Female"],
+  ["NONE", "Prefer not to say"],
+];
+
+const STATUS_STYLE = {
+  PENDING: "statusPending",
+  CONFIRMED: "statusConfirmed",
+  COMPLETED: "statusConfirmed",
+  CANCELED: "statusCanceled",
+};
+
+/** Message from the API error body if it has one, otherwise the fallback. */
+function apiMessage(err, fallback) {
+  const data = err?.response?.data;
+  if (typeof data === "string" && data.trim()) return data;
+  return data?.message || data?.error || fallback;
+}
+
+function initials(p) {
+  return `${p.firstname?.[0] ?? ""}${p.lastname?.[0] ?? ""}`.toUpperCase();
+}
 
 function BookingPage() {
   const { bookingId } = useParams();
@@ -50,20 +88,15 @@ function BookingPage() {
 
   const [loading, setLoading] = useState(true);
   const [busyAdd, setBusyAdd] = useState(false);
+  const [busyCreate, setBusyCreate] = useState(false);
   const [busyPay, setBusyPay] = useState(false);
 
-  const [error, setError] = useState(null);
+  const [loadError, setLoadError] = useState(null);
+  const [actionError, setActionError] = useState(null);
   const [success, setSuccess] = useState(null);
 
-  const [form, setForm] = useState({
-    firstname: "",
-    lastname: "",
-    dateOfBirth: "",
-    gender: "",
-    countryId: "",
-    passportNumber: "",
-    documentExpDate: ""
-  });
+  const [form, setForm] = useState(EMPTY_FORM);
+  const today = toIsoDate(new Date());
 
   /* =========================
      Effects
@@ -76,20 +109,20 @@ function BookingPage() {
 
   const loadInitialData = async () => {
     setLoading(true);
-    setError(null);
+    setLoadError(null);
 
     try {
       const [bookingRes, passengersRes, countriesRes] = await Promise.all([
         getBookingById(bookingId),
         getPassengers(),
-        getCountries()
+        getCountries(),
       ]);
 
       setBooking(bookingRes.data);
       setAvailablePassengers(passengersRes.data);
       setCountries(countriesRes.data);
     } catch {
-      setError("Failed to load booking data.");
+      setLoadError("We couldn't load this booking.");
     } finally {
       setLoading(false);
     }
@@ -110,76 +143,73 @@ function BookingPage() {
     return `${d}/${m}/${y}`;
   };
 
-  const resetForm = () => {
-    setForm({
-      firstname: "",
-      lastname: "",
-      dateOfBirth: "",
-      gender: "",
-      countryId: "",
-      passportNumber: "",
-      documentExpDate: ""
-    });
+  const setField = (name) => (e) => setForm((f) => ({ ...f, [name]: e.target.value }));
+
+  const flash = (message) => {
+    setActionError(null);
+    setSuccess(message);
   };
 
   /* =========================
      Actions
      ========================= */
 
-  const handleCreatePassenger = async () => {
-    setError(null);
+  const handleCreatePassenger = async (e) => {
+    e.preventDefault();
+    setActionError(null);
     setSuccess(null);
+    setBusyCreate(true);
 
     try {
       const res = await createPassenger({
         firstname: form.firstname.trim(),
         lastname: form.lastname.trim(),
         dateOfBirth: formatDate(form.dateOfBirth),
-        gender: form.gender.trim(),
+        gender: form.gender,
         countryId: Number(form.countryId),
         passportNumber: form.passportNumber.trim(),
-        documentExpDate: formatDate(form.documentExpDate)
+        documentExpDate: formatDate(form.documentExpDate),
       });
 
       setAvailablePassengers((prev) => [res.data, ...prev]);
       setSelectedPassengerId(res.data.id);
-      setSuccess("Passenger created.");
-      resetForm();
-    } catch {
-      alert("Failed to create passenger.");
+      setForm(EMPTY_FORM);
+      flash(`${res.data.firstname} ${res.data.lastname} saved. Add them to the booking above.`);
+    } catch (err) {
+      setActionError(apiMessage(err, "Couldn't save the passenger. Please check the details."));
+    } finally {
+      setBusyCreate(false);
     }
   };
 
   const handleAddPassengerToFlight = async () => {
-    if (!selectedPassengerId) return;
-    if (!activeFlightIds.length) return;
+    if (!selectedPassengerId || !activeFlightIds.length) return;
 
     setBusyAdd(true);
     setSuccess(null);
+    setActionError(null);
 
     try {
       for (const fid of activeFlightIds) {
         await addItemToBooking(bookingId, {
           flightId: fid,
           passengerId: selectedPassengerId,
-          currency: "EUR"
+          currency: "EUR",
         });
       }
 
-      setAvailablePassengers((prev) =>
-        prev.filter((p) => p.id !== selectedPassengerId)
-      );
+      setAvailablePassengers((prev) => prev.filter((p) => p.id !== selectedPassengerId));
       setSelectedPassengerId(null);
 
       await refreshBooking();
 
-      setSuccess(
+      flash(
         isRoundTrip
           ? "Passenger added to outbound and return flights."
-          : "Passenger added to flight."
+          : "Passenger added to the flight."
       );
-    } catch {
-      alert("Failed to add passenger to flight.");
+    } catch (err) {
+      setActionError(apiMessage(err, "Couldn't add the passenger to the flight."));
     } finally {
       setBusyAdd(false);
     }
@@ -188,18 +218,19 @@ function BookingPage() {
   const handlePayment = async () => {
     setBusyPay(true);
     setSuccess(null);
+    setActionError(null);
 
     try {
       await initiatePayment(bookingId, {
         provider: "STRIPE",
         paymentMethodToken: "test-token",
-        currency: "EUR"
+        currency: "EUR",
       });
 
       await refreshBooking();
-      setSuccess("Payment successful. Booking confirmed.");
-    } catch {
-      alert("Payment failed.");
+      flash("Payment successful. Your booking is confirmed.");
+    } catch (err) {
+      setActionError(apiMessage(err, "Payment failed. Please try again."));
     } finally {
       setBusyPay(false);
     }
@@ -209,188 +240,252 @@ function BookingPage() {
      Render
      ========================= */
 
-  if (loading) return <p className={styles.page}>Loading booking…</p>;
-  if (error) return <p className={styles.page}>{error}</p>;
+  if (loading || loadError) {
+    return (
+      <div className={layout.page}>
+        <SiteHeader />
+        <div className={layout.state}>
+          {loading ? (
+            <>
+              <div className={layout.spinner} />
+              Loading booking…
+            </>
+          ) : (
+            <>
+              <p>{loadError}</p>
+              <Link to="/">Back to search</Link>
+            </>
+          )}
+        </div>
+      </div>
+    );
+  }
+
+  const items = booking.items ?? [];
+  const isPending = booking.status === "PENDING";
+  const statusClass = styles[STATUS_STYLE[booking.status]] ?? styles.statusPending;
+  const shortRef = String(booking.id).slice(0, 8).toUpperCase();
 
   return (
-    <div className={styles.page}>
-      {/* HEADER */}
-      <header className={styles.header}>
-        <div className={styles.container}>
-          <span className={styles.logo}>✈ Flyghting</span>
-        </div>
-      </header>
+    <div className={layout.page}>
+      <SiteHeader />
 
       {/* HERO */}
       <section className={styles.hero}>
-        <div className={styles.container}>
-          <h1 className={styles.heroTitle}>Booking</h1>
-          <div className={styles.heroMeta}>
-            ID: {booking.id} · Status: {booking.status} ·{" "}
-            {isRoundTrip ? "Round-trip" : "One-way"}
+        <div className={layout.container}>
+          <div className={styles.heroBadges}>
+            <span className={`${styles.status} ${statusClass}`}>{booking.status}</span>
+            <span className={styles.heroBadge}>{isRoundTrip ? "Round-trip" : "One-way"}</span>
           </div>
+          <h1 className={styles.heroTitle}>
+            {isPending ? "Complete your booking" : "Your booking"}
+          </h1>
+          <p className={styles.heroMeta} title={booking.id}>
+            Booking reference <strong>{shortRef}</strong>
+          </p>
         </div>
       </section>
 
       {/* CONTENT */}
-      <main className={styles.container}>
-        <div className={styles.content}>
+      <main className={`${layout.container} ${styles.layout}`}>
+        <div className={styles.mainCol}>
+          {actionError && (
+            <div className={`${styles.banner} ${styles.bannerError}`} role="alert">
+              {actionError}
+            </div>
+          )}
+          {success && (
+            <div className={`${styles.banner} ${styles.bannerSuccess}`} role="status">
+              {success}
+            </div>
+          )}
+
           {/* PASSENGERS */}
-          <div className={styles.card}>
-            <h3>Passengers</h3>
-
-            <div className={styles.passengerList}>
-              {availablePassengers.map((p) => (
-                <div
-                  key={p.id}
-                  className={
-                    p.id === selectedPassengerId
-                      ? `${styles.passengerItem} ${styles.passengerItemActive}`
-                      : styles.passengerItem
-                  }
-                  onClick={() => setSelectedPassengerId(p.id)}
-                >
-                  {p.firstname} {p.lastname}
+          {isPending && (
+            <section className={styles.card}>
+              <div className={styles.cardHeader}>
+                <span className={styles.step}>1</span>
+                <div>
+                  <h2>Who's flying?</h2>
+                  <p>
+                    Pick a saved passenger and add them to{" "}
+                    {isRoundTrip ? "both flights" : "the flight"}.
+                  </p>
                 </div>
-              ))}
-            </div>
+              </div>
 
-            <button
-              className={styles.secondaryBtn}
-              disabled={!selectedPassengerId || busyAdd}
-              onClick={handleAddPassengerToFlight}
-            >
-              {busyAdd
-                ? "Adding…"
-                : isRoundTrip
-                ? "Add passenger to outbound + return"
-                : "Add passenger to flight"}
-            </button>
-          </div>
+              {availablePassengers.length === 0 ? (
+                <p className={styles.muted}>No saved passengers yet. Add one below.</p>
+              ) : (
+                <div className={styles.passengerList} role="listbox" aria-label="Saved passengers">
+                  {availablePassengers.map((p) => {
+                    const active = p.id === selectedPassengerId;
+                    return (
+                      <button
+                        type="button"
+                        key={p.id}
+                        role="option"
+                        aria-selected={active}
+                        className={`${styles.passengerItem} ${active ? styles.passengerItemActive : ""}`}
+                        onClick={() => setSelectedPassengerId(active ? null : p.id)}
+                      >
+                        <span className={styles.avatar}>{initials(p)}</span>
+                        <span className={styles.passengerName}>
+                          {p.firstname} {p.lastname}
+                        </span>
+                        {active && <span className={styles.check}>✓</span>}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
 
-          {/* ADD PASSENGER */}
-          <div className={styles.card}>
-            <h3>Add passenger</h3>
-
-            <div className={styles.formGrid}>
-              <input
-                placeholder="Firstname"
-                value={form.firstname}
-                onChange={(e) =>
-                  setForm({ ...form, firstname: e.target.value })
-                }
-              />
-              <input
-                placeholder="Lastname"
-                value={form.lastname}
-                onChange={(e) =>
-                  setForm({ ...form, lastname: e.target.value })
-                }
-              />
-             <div className={styles.field}>
-               <label>Date of birth</label>
-               <input
-                 type="date"
-                 value={form.dateOfBirth}
-                 onChange={(e) =>
-                   setForm({ ...form, dateOfBirth: e.target.value })
-                 }
-               />
-             </div>
-              <input
-                placeholder="Gender"
-                value={form.gender}
-                onChange={(e) =>
-                  setForm({ ...form, gender: e.target.value })
-                }
-              />
-              <select
-                value={form.countryId}
-                onChange={(e) =>
-                  setForm({ ...form, countryId: e.target.value })
-                }
+              <button
+                type="button"
+                className={styles.primaryBtn}
+                disabled={!selectedPassengerId || busyAdd}
+                onClick={handleAddPassengerToFlight}
               >
-                <option value="">Select country</option>
-                {countries.map((c) => (
-                  <option key={c.id} value={c.id}>
-                    {c.name}
-                  </option>
-                ))}
-              </select>
-              <input
-                placeholder="Passport number"
-                value={form.passportNumber}
-                onChange={(e) =>
-                  setForm({ ...form, passportNumber: e.target.value })
-                }
-              />
-             <div className={styles.field}>
-               <label>Document expiry date</label>
-               <input
-                 type="date"
-                 value={form.documentExpDate}
-                 onChange={(e) =>
-                   setForm({ ...form, documentExpDate: e.target.value })
-                 }
-               />
-             </div>
-            </div>
+                {busyAdd
+                  ? "Adding…"
+                  : isRoundTrip
+                  ? "Add to outbound + return"
+                  : "Add to flight"}
+              </button>
+            </section>
+          )}
 
-            <button className={styles.primaryBtn} onClick={handleCreatePassenger}>
-              Create Passenger
-            </button>
-          </div>
-
-          {/* SUMMARY */}
-          <div className={styles.card}>
-            <h3>Booking summary</h3>
-
-            {booking.items?.length === 0 ? (
-              <p>No items yet.</p>
-            ) : (
-              <>
-                <table className={styles.table}>
-                  <thead>
-                    <tr>
-                      <th>Passenger</th>
-                      <th>Flight</th>
-                      <th>Price</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {booking.items.map((item) => (
-                      <tr key={`${item.flightId}-${item.passengerId}`}>
-                        <td>
-                          {item.firstname} {item.lastname}
-                        </td>
-                        <td>{item.flightNumber}</td>
-                        <td>
-                          {item.price} {item.currency}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-
-                <div className={styles.totalRow}>
-                  Total: {booking.total} EUR
+          {/* NEW PASSENGER */}
+          {isPending && (
+            <form className={styles.card} onSubmit={handleCreatePassenger}>
+              <div className={styles.cardHeader}>
+                <span className={styles.step}>+</span>
+                <div>
+                  <h2>New passenger</h2>
+                  <p>Enter details exactly as they appear in the travel document.</p>
                 </div>
-              </>
+              </div>
+
+              <div className={styles.formGrid}>
+                <label className={styles.field}>
+                  <span>First name</span>
+                  <input value={form.firstname} onChange={setField("firstname")} required />
+                </label>
+                <label className={styles.field}>
+                  <span>Last name</span>
+                  <input value={form.lastname} onChange={setField("lastname")} required />
+                </label>
+                <label className={styles.field}>
+                  <span>Date of birth</span>
+                  <input
+                    type="date"
+                    max={today}
+                    value={form.dateOfBirth}
+                    onChange={setField("dateOfBirth")}
+                    required
+                  />
+                </label>
+                <label className={styles.field}>
+                  <span>Gender</span>
+                  <select value={form.gender} onChange={setField("gender")} required>
+                    <option value="">Select</option>
+                    {GENDERS.map(([value, text]) => (
+                      <option key={value} value={value}>
+                        {text}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label className={styles.field}>
+                  <span>Nationality</span>
+                  <select value={form.countryId} onChange={setField("countryId")} required>
+                    <option value="">Select country</option>
+                    {countries.map((c) => (
+                      <option key={c.id} value={c.id}>
+                        {c.name}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label className={styles.field}>
+                  <span>Passport number</span>
+                  <input
+                    value={form.passportNumber}
+                    onChange={setField("passportNumber")}
+                    required
+                  />
+                </label>
+                <label className={styles.field}>
+                  <span>Document expiry date</span>
+                  <input
+                    type="date"
+                    min={today}
+                    value={form.documentExpDate}
+                    onChange={setField("documentExpDate")}
+                    required
+                  />
+                </label>
+              </div>
+
+              <button type="submit" className={styles.secondaryBtn} disabled={busyCreate}>
+                {busyCreate ? "Saving…" : "Save passenger"}
+              </button>
+            </form>
+          )}
+
+          {!isPending && (
+            <section className={`${styles.card} ${styles.confirmed}`}>
+              <span className={styles.confirmedIcon} aria-hidden="true">✓</span>
+              <h2>You're all set</h2>
+              <p>Booking {shortRef} is {booking.status.toLowerCase()}.</p>
+              <Link to="/" className={styles.secondaryBtn}>
+                Search another flight
+              </Link>
+            </section>
+          )}
+        </div>
+
+        {/* SUMMARY */}
+        <aside className={styles.sideCol}>
+          <section className={`${styles.card} ${styles.summary}`}>
+            <h2>Booking summary</h2>
+
+            {items.length === 0 ? (
+              <p className={styles.muted}>No passengers added yet.</p>
+            ) : (
+              <ul className={styles.items}>
+                {items.map((item, i) => (
+                  <li key={item.ticketNumber ?? `${item.flightNumber}-${i}`} className={styles.item}>
+                    <div>
+                      <span className={styles.itemName}>
+                        {item.firstname} {item.lastname}
+                      </span>
+                      <span className={styles.itemFlight}>Flight {item.flightNumber}</span>
+                    </div>
+                    <span className={styles.itemPrice}>{formatPrice(item.price, item.currency)}</span>
+                  </li>
+                ))}
+              </ul>
             )}
 
-            {booking.items?.length > 0 && booking.status === "PENDING" && (
+            <div className={styles.totalRow}>
+              <span>Total</span>
+              <span className={styles.total}>{formatPrice(booking.total ?? 0)}</span>
+            </div>
+
+            {isPending && (
               <button
-                className={styles.primaryBtn}
-                disabled={busyPay}
+                type="button"
+                className={styles.payBtn}
+                disabled={items.length === 0 || busyPay}
                 onClick={handlePayment}
               >
-                {busyPay ? "Processing…" : "Pay & Confirm Booking"}
+                {busyPay ? "Processing…" : "Pay & confirm booking"}
               </button>
             )}
-
-            {success && <div className={styles.success}>{success}</div>}
-          </div>
-        </div>
+            {isPending && <p className={styles.secureNote}>🔒 Payment is processed securely</p>}
+          </section>
+        </aside>
       </main>
     </div>
   );

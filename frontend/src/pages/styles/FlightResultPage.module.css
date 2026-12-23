@@ -1,60 +1,214 @@
-.results {
-  padding: 28px 0 60px;
+/* =========================
+   SEARCH SUMMARY BAND
+   ========================= */
+
+.summaryBand {
+  background:
+    radial-gradient(900px 300px at 90% -20%, rgba(120, 160, 255, 0.5), transparent 60%),
+    linear-gradient(135deg, #0b1b4d 0%, #1d3fb8 60%, #2f5bea 100%);
+  color: #ffffff;
+  padding: 36px 0 40px;
 }
 
-.results h2 {
-  margin: 0 0 14px;
-  font-size: 22px;
+.summary {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
 }
 
-.roundTripGrid {
+.tripBadge {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.route {
+  margin: 0 0 6px;
+  font-size: clamp(24px, 4vw, 34px);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.arrow {
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 600;
+}
+
+.dates {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 15px;
+}
+
+.modifyBtn {
+  flex: none;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+
+.modifyBtn:hover {
+  background: rgba(255, 255, 255, 0.24);
+  text-decoration: none;
+}
+
+/* =========================
+   CONTENT
+   ========================= */
+
+.content {
+  padding: 32px 0 64px;
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  gap: 36px;
 }
 
-.resultsList {
+.withBar {
+  padding-bottom: 120px;
+}
+
+.section {
+  display: grid;
+  gap: 14px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sectionHeader h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.sectionMeta {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.list {
   display: grid;
   gap: 12px;
 }
 
-.flightCard {
-  background: #fff;
-  border-radius: 14px;
-  padding: 14px 16px;
+.alert {
+  margin: 0;
+  padding: 12px 16px;
+  border-radius: var(--radius);
+  background: var(--danger-soft);
+  color: var(--danger);
+  font-weight: 500;
+}
+
+/* Empty / error state */
+.empty {
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.06);
-  border: 1px solid rgba(17, 24, 39, 0.04);
+  gap: 6px;
+  padding: 40px 24px;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  text-align: center;
+  color: var(--text-muted);
 }
 
-.flightRight {
-  text-align: right;
+.empty p {
+  margin: 0;
+  font-weight: 500;
+  color: var(--text);
 }
 
-.price {
-  font-weight: 800;
-  margin-bottom: 8px;
-}
-
-.selectBtn {
-  border: none;
-  border-radius: 10px;
-  padding: 8px 12px;
+.emptyIcon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 6px;
+  border-radius: 50%;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-size: 18px;
   font-weight: 700;
-  cursor: pointer;
-  background: #2563eb;
-  color: #fff;
 }
 
-.selectBtn:hover {
-  background: #1d4ed8;
+/* =========================
+   STICKY CHECKOUT BAR
+   ========================= */
+
+.bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 40;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: saturate(180%) blur(12px);
+  border-top: 1px solid var(--border);
+  box-shadow: 0 -8px 24px rgba(15, 23, 42, 0.06);
 }
 
-/* Responsive */
-@media (max-width: 900px) {
-  .roundTripGrid {
-    grid-template-columns: 1fr;
+.barInner {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.barInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.barLabel {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.barTotal {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.continueBtn {
+  height: 48px;
+  padding: 0 26px;
+  border: none;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--accent), #ff9a5a);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  box-shadow: 0 10px 22px rgba(255, 122, 69, 0.32);
+}
+
+.continueBtn:disabled {
+  background: var(--border-strong);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .summary {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }

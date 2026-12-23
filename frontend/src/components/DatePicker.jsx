@@ -10,7 +10,6 @@ function formatDisplay(iso) {
     weekday: "short",
     day: "numeric",
     month: "short",
-    year: "numeric",
   });
 }
 
@@ -28,8 +27,18 @@ function buildMonth(year, month) {
  * Calendar popover.
  * - minDate: "yyyy-MM-dd"; earlier days are disabled
  * - availableDates: Set of "yyyy-MM-dd" or null; when a Set, only those days are selectable
+ * - align: "left" | "right" edge the popover is anchored to
  */
-function DatePicker({ label, value, onChange, minDate, availableDates, loading, placeholder }) {
+function DatePicker({
+  label,
+  value,
+  onChange,
+  minDate,
+  availableDates,
+  loading,
+  placeholder,
+  align = "left",
+}) {
   const [open, setOpen] = useState(false);
   const [view, setView] = useState(() => new Date());
   const wrapperRef = useRef(null);
@@ -84,20 +93,26 @@ function DatePicker({ label, value, onChange, minDate, availableDates, loading, 
 
   return (
     <div className={styles.wrapper} ref={wrapperRef}>
-      <label>{label}</label>
       <button
         type="button"
-        className={`${styles.trigger} ${value ? "" : styles.placeholder}`}
+        className={`${styles.trigger} ${open ? styles.triggerOpen : ""}`}
         onClick={toggleCalendar}
         aria-haspopup="dialog"
         aria-expanded={open}
       >
-        <span>{value ? formatDisplay(value) : placeholder}</span>
-        <span className={styles.calendarIcon} aria-hidden="true">📅</span>
+        <span className={styles.label}>{label}</span>
+        <span className={value ? styles.value : styles.placeholder}>
+          {value ? formatDisplay(value) : placeholder}
+        </span>
+        {loading && <span className={styles.loadingDot} aria-hidden="true" />}
       </button>
 
       {open && (
-        <div className={styles.popover} role="dialog" aria-label={label}>
+        <div
+          className={`${styles.popover} ${align === "right" ? styles.popoverRight : ""}`}
+          role="dialog"
+          aria-label={label}
+        >
           <div className={styles.header}>
             <button
               type="button"

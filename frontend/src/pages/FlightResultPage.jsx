@@ -1,11 +1,55 @@
 import { useEffect, useState } from "react";
-import { useLocation, useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 
 import { searchOneWay, searchRoundTrip } from "../api/flights";
 import { createBooking } from "../api/bookings";
+import FlightCard from "../components/FlightCard";
+import SiteHeader from "../components/SiteHeader";
+import { formatLongDate } from "../utils/dates";
+import { formatPrice } from "../utils/money";
 
 import layout from "./styles/PageLayout.module.css";
 import styles from "./styles/FlightResultPage.module.css";
+
+const toYYMMDD = (isoDate) => {
+  if (!isoDate) return null;
+  const [y, m, d] = isoDate.split("-");
+  return `${y.slice(2)}${m}${d}`;
+};
+
+function FlightSection({ title, subtitle, flights, selectedId, onSelect, busyId, actionLabel }) {
+  return (
+    <section className={styles.section}>
+      <div className={styles.sectionHeader}>
+        <h2>{title}</h2>
+        <span className={styles.sectionMeta}>
+          {subtitle} · {flights.length} {flights.length === 1 ? "flight" : "flights"}
+        </span>
+      </div>
+
+      {flights.length === 0 ? (
+        <div className={styles.empty}>
+          <span className={styles.emptyIcon} aria-hidden="true">✈</span>
+          <p>No flights on this day.</p>
+          <Link to="/">Try another date</Link>
+        </div>
+      ) : (
+        <div className={styles.list}>
+          {flights.map((f) => (
+            <FlightCard
+              key={f.id}
+              flight={f}
+              selected={selectedId === f.id}
+              busy={busyId === f.id}
+              actionLabel={actionLabel}
+              onAction={() => onSelect(f)}
+            />
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
 
 function FlightResultPage() {
   const { state } = useLocation();
@@ -13,21 +57,17 @@ function FlightResultPage() {
 
   const [results, setResults] = useState(null);
   const [error, setError] = useState(null);
+  const [bookingError, setBookingError] = useState(null);
+  const [busyId, setBusyId] = useState(null);
 
-  const [selectedOutboundId, setSelectedOutboundId] = useState(null);
-  const [selectedReturnId, setSelectedReturnId] = useState(null);
+  const [selectedOutbound, setSelectedOutbound] = useState(null);
+  const [selectedReturn, setSelectedReturn] = useState(null);
 
   useEffect(() => {
     if (!state) {
       navigate("/");
       return;
     }
-
-    const toYYMMDD = (isoDate) => {
-      if (!isoDate) return null;
-      const [y, m, d] = isoDate.split("-");
-      return `${y.slice(2)}${m}${d}`;
-    };
 
     const loadFlights = async () => {
       try {
@@ -48,135 +88,152 @@ function FlightResultPage() {
           setResults({ type: "ROUND_TRIP", data: res.data });
         }
       } catch {
-        setError("Flight search failed.");
+        setError("Flight search failed. Please try again.");
       }
     };
 
     loadFlights();
   }, [state, navigate]);
 
-  const startOneWayBooking = async (flightId) => {
-    const bookingRes = await createBooking();
-    navigate(`/bookings/${bookingRes.data.id}?flightId=${flightId}`);
+  const startOneWayBooking = async (flight) => {
+    setBusyId(flight.id);
+    setBookingError(null);
+    try {
+      const bookingRes = await createBooking();
+      navigate(`/bookings/${bookingRes.data.id}?flightId=${flight.id}`);
+    } catch {
+      setBookingError("Could not start the booking. Please try again.");
+      setBusyId(null);
+    }
   };
 
   const startRoundTripBooking = async () => {
-    const bookingRes = await createBooking();
-    navigate(
-      `/bookings/${bookingRes.data.id}?outboundFlightId=${selectedOutboundId}&returnFlightId=${selectedReturnId}`
-    );
+    setBusyId("round-trip");
+    setBookingError(null);
+    try {
+      const bookingRes = await createBooking();
+      navigate(
+        `/bookings/${bookingRes.data.id}?outboundFlightId=${selectedOutbound.id}&returnFlightId=${selectedReturn.id}`
+      );
+    } catch {
+      setBookingError("Could not start the booking. Please try again.");
+      setBusyId(null);
+    }
   };
+
+  if (!state) return null;
+
+  const isRoundTrip = state.tripType === "ROUND_TRIP";
+  const fromLabel = state.originLabel || state.origin;
+  const toLabel = state.destinationLabel || state.destination;
+  const roundTripTotal =
+    selectedOutbound && selectedReturn
+      ? Number(selectedOutbound.price) + Number(selectedReturn.price)
+      : null;
 
   return (
     <div className={layout.page}>
-      {/* HEADER */}
-      <header className={`${layout.header} ${layout.container}`}>
-        <span className={layout.logo}>✈ Flyghting</span>
-      </header>
+      <SiteHeader />
 
-      {/* CONTENT */}
-      <section className={`${styles.results} ${layout.container}`}>
-        <h2>Available flights</h2>
+      {/* SEARCH SUMMARY */}
+      <section className={styles.summaryBand}>
+        <div className={`${layout.container} ${styles.summary}`}>
+          <div>
+            <span className={styles.tripBadge}>{isRoundTrip ? "Round-trip" : "One-way"}</span>
+            <h1 className={styles.route}>
+              {fromLabel} <span className={styles.arrow}>{isRoundTrip ? "⇄" : "→"}</span> {toLabel}
+            </h1>
+            <p className={styles.dates}>
+              {formatLongDate(state.departureDate)}
+              {isRoundTrip && ` – ${formatLongDate(state.returnDate)}`}
+            </p>
+          </div>
+          <Link to="/" className={styles.modifyBtn}>
+            Modify search
+          </Link>
+        </div>
+      </section>
 
-        {error && <p>{error}</p>}
-        {!results && !error && <p>Loading flights...</p>}
+      <main className={`${layout.container} ${styles.content} ${isRoundTrip ? styles.withBar : ""}`}>
+        {bookingError && (
+          <p className={styles.alert} role="alert">
+            {bookingError}
+          </p>
+        )}
+
+        {error && (
+          <div className={styles.empty}>
+            <span className={styles.emptyIcon} aria-hidden="true">!</span>
+            <p>{error}</p>
+            <Link to="/">Back to search</Link>
+          </div>
+        )}
+
+        {!results && !error && (
+          <div className={layout.state}>
+            <div className={layout.spinner} />
+            Searching flights…
+          </div>
+        )}
 
         {results?.type === "ONE_WAY" && (
-          <div className={styles.resultsList}>
-            {results.data.flights.map((f) => (
-              <div key={f.id} className={styles.flightCard}>
-                <div>
-                  <strong>{f.flightNumber}</strong>
-                  <div>{f.departureTime} → {f.arrivalTime}</div>
-                  <div>
-                    {f.originAirportCode} → {f.destinationAirportCode}
-                  </div>
-                </div>
-
-                <div className={styles.flightRight}>
-                  <div className={styles.price}>{f.price} EUR</div>
-                  <button
-                    className={styles.selectBtn}
-                    onClick={() => startOneWayBooking(f.id)}
-                  >
-                    Select
-                  </button>
-                </div>
-              </div>
-            ))}
-          </div>
+          <FlightSection
+            title="Choose your flight"
+            subtitle={formatLongDate(state.departureDate)}
+            flights={results.data.flights}
+            busyId={busyId}
+            actionLabel="Book"
+            onSelect={startOneWayBooking}
+          />
         )}
 
         {results?.type === "ROUND_TRIP" && (
           <>
-            <div className={styles.roundTripGrid}>
-              {/* OUTBOUND */}
-              <div>
-                <h3>Outbound</h3>
-                {results.data.outbound.map((f) => (
-                  <div key={f.id} className={styles.flightCard}>
-                    <div>
-                      <strong>{f.flightNumber}</strong>
-                      <div>{f.departureTime} → {f.arrivalTime}</div>
-                      <div>
-                        {f.originAirportCode} → {f.destinationAirportCode}
-                      </div>
-                    </div>
-
-                    <div className={styles.flightRight}>
-                      <div className={styles.price}>{f.price} EUR</div>
-                      <button
-                        className={styles.selectBtn}
-                        onClick={() => setSelectedOutboundId(f.id)}
-                      >
-                        {selectedOutboundId === f.id ? "Selected" : "Select"}
-                      </button>
-                    </div>
-                  </div>
-                ))}
-              </div>
-
-              {/* RETURN */}
-              <div>
-                <h3>Return</h3>
-                {results.data.inbound.map((f) => (
-                  <div key={f.id} className={styles.flightCard}>
-                    <div>
-                      <strong>{f.flightNumber}</strong>
-                      <div>{f.departureTime} → {f.arrivalTime}</div>
-                      <div>
-                        {f.originAirportCode} → {f.destinationAirportCode}
-                      </div>
-                    </div>
-
-                    <div className={styles.flightRight}>
-                      <div className={styles.price}>{f.price} EUR</div>
-                      <button
-                        className={styles.selectBtn}
-                        disabled={!selectedOutboundId}
-                        onClick={() => setSelectedReturnId(f.id)}
-                      >
-                        {selectedReturnId === f.id ? "Selected" : "Select"}
-                      </button>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {selectedOutboundId && selectedReturnId && (
-              <div style={{ textAlign: "center", marginTop: 24 }}>
-                <button
-                  className={styles.selectBtn}
-                  onClick={startRoundTripBooking}
-                >
-                  Continue to booking
-                </button>
-              </div>
-            )}
+            <FlightSection
+              title="1. Outbound flight"
+              subtitle={formatLongDate(state.departureDate)}
+              flights={results.data.outbound}
+              selectedId={selectedOutbound?.id}
+              onSelect={setSelectedOutbound}
+            />
+            <FlightSection
+              title="2. Return flight"
+              subtitle={formatLongDate(state.returnDate)}
+              flights={results.data.inbound}
+              selectedId={selectedReturn?.id}
+              onSelect={setSelectedReturn}
+            />
           </>
         )}
-      </section>
+      </main>
+
+      {/* STICKY CHECKOUT BAR (round-trip) */}
+      {results?.type === "ROUND_TRIP" && (
+        <div className={styles.bar}>
+          <div className={`${layout.container} ${styles.barInner}`}>
+            <div className={styles.barInfo}>
+              <span className={styles.barLabel}>
+                {roundTripTotal !== null
+                  ? "Total per person"
+                  : !selectedOutbound
+                  ? "Select an outbound flight"
+                  : "Now select a return flight"}
+              </span>
+              {roundTripTotal !== null && (
+                <span className={styles.barTotal}>{formatPrice(roundTripTotal)}</span>
+              )}
+            </div>
+            <button
+              type="button"
+              className={styles.continueBtn}
+              disabled={roundTripTotal === null || busyId === "round-trip"}
+              onClick={startRoundTripBooking}
+            >
+              {busyId === "round-trip" ? "Please wait…" : "Continue to booking →"}
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

@@ -17,6 +17,7 @@ function formatAirport(airport) {
  */
 function AirportAutocomplete({ label, value, onChange, onSelect, placeholder }) {
   const listId = useId();
+  const inputId = useId();
   const [suggestions, setSuggestions] = useState([]);
   const [open, setOpen] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -90,8 +91,9 @@ function AirportAutocomplete({ label, value, onChange, onSelect, placeholder }) 
 
   return (
     <div className={styles.wrapper} ref={wrapperRef}>
-      <label>{label}</label>
+      <label htmlFor={inputId}>{label}</label>
       <input
+        id={inputId}
         value={value}
         placeholder={placeholder}
         autoComplete="off"
